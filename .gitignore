@@ -1,0 +1,39 @@
+# ROS2 generated directories
+build/
+install/
+log/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporary files
+*.bak
+*.tmp
+*.swp
+backup_*/
+
+# ROS2 recordings
+*.db3
+*.db3-wal
+*.db3-shm
+*.mcap
+
+# Large archives and videos
+*.zip
+*.tar.gz
+*.mp4
+*.mkv
+*.avi
+
+# Environment and credentials
+.env
+.venv/
+venv/
+*.pem
+
+# IDE files
+.vscode/
+.idea/
+api_config.ini

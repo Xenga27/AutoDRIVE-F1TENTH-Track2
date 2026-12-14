@@ -1,0 +1,547 @@
+[INFO] [launch]: All log files can be found below /home/admin2/.ros/log/2026-12-15-03-38-44-800533-admin2-500TGA-500SGA-10098
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [pid_controller_node-1]: process started with pid [10100]
+[pid_controller_node-1] [INFO] [1797273525.297010797] [pid_controller_node]: [SPEED PROFILE] 360 points | min=0.400 | max=0.400 m/s
+[pid_controller_node-1] [INFO] [1797273525.297370545] [pid_controller_node]: Loaded 360 waypoints from /home/admin2/autodrive_ws/waypoints/track2/racing_line_v10_constant.csv
+[pid_controller_node-1] [WARN] [1797273525.301278626] [pid_controller_node]: Non-ideal bridge: tail curvature 1.42 1/m (limit 1.40), joint kink 0° (limit 25°). Using the best available; consider loop_bridge_mode:="hermite".
+[pid_controller_node-1] [INFO] [1797273525.301662183] [pid_controller_node]: [SPEED PROFILE LOOP] 373 synchronized points
+[pid_controller_node-1] [INFO] [1797273525.301882278] [pid_controller_node]: Loop closed: 0 tail point(s) trimmed, 13 bridge point(s) inserted over a gap of 1.50 m in "hermite" mode (bridge curvature 0.83 1/m, tail 1.42 1/m, joint kink 0°). Final path: 373 points.
+[pid_controller_node-1] [INFO] [1797273525.302089692] [pid_controller_node]: Trajectory loaded from CSV: 373 points (/home/admin2/autodrive_ws/waypoints/track2/racing_line_v10_constant.csv)
+[pid_controller_node-1] [INFO] [1797273526.803109721] [pid_controller_node]: [THROTTLE LOW] idx=11 lap=0 v_est=0.722 v_target=0.400 ff=0.0320 pid=-0.0310 thr=0.0010 age=0.02
+[pid_controller_node-1] [INFO] [1797273529.604461649] [pid_controller_node]: [THROTTLE LOW] idx=25 lap=0 v_est=0.718 v_target=0.400 ff=0.0320 pid=-0.0335 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797273532.313712892] [pid_controller_node]: [THROTTLE LOW] idx=39 lap=0 v_est=0.690 v_target=0.400 ff=0.0320 pid=-0.0332 thr=0.0000 age=0.10
+[pid_controller_node-1] [INFO] [1797273535.002912056] [pid_controller_node]: [THROTTLE LOW] idx=51 lap=0 v_est=0.692 v_target=0.400 ff=0.0320 pid=-0.0351 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797273537.704276576] [pid_controller_node]: [THROTTLE LOW] idx=63 lap=0 v_est=0.676 v_target=0.400 ff=0.0320 pid=-0.0353 thr=0.0000 age=0.04
+[pid_controller_node-1] [INFO] [1797273540.404398390] [pid_controller_node]: [THROTTLE LOW] idx=76 lap=0 v_est=0.677 v_target=0.400 ff=0.0320 pid=-0.0367 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797273543.103940263] [pid_controller_node]: [THROTTLE LOW] idx=88 lap=0 v_est=0.680 v_target=0.400 ff=0.0320 pid=-0.0369 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797273545.803964720] [pid_controller_node]: [THROTTLE LOW] idx=100 lap=0 v_est=0.707 v_target=0.400 ff=0.0320 pid=-0.0398 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797273548.503281543] [pid_controller_node]: [THROTTLE LOW] idx=112 lap=0 v_est=0.685 v_target=0.400 ff=0.0320 pid=-0.0373 thr=0.0000 age=0.04
+[pid_controller_node-1] [INFO] [1797273551.320571859] [pid_controller_node]: [THROTTLE LOW] idx=123 lap=0 v_est=0.683 v_target=0.400 ff=0.0320 pid=-0.0374 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797273553.803652218] [pid_controller_node]: [THROTTLE LOW] idx=134 lap=0 v_est=0.705 v_target=0.400 ff=0.0320 pid=-0.0395 thr=0.0000 age=0.00
+[pid_controller_node-1] [INFO] [1797273556.403486693] [pid_controller_node]: [THROTTLE LOW] idx=144 lap=0 v_est=0.624 v_target=0.400 ff=0.0320 pid=-0.0312 thr=0.0008 age=0.06
+[pid_controller_node-1] [INFO] [1797273559.403925272] [pid_controller_node]: [THROTTLE LOW] idx=157 lap=0 v_est=0.674 v_target=0.400 ff=0.0320 pid=-0.0365 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797273562.104681435] [pid_controller_node]: [THROTTLE LOW] idx=166 lap=0 v_est=0.622 v_target=0.400 ff=0.0320 pid=-0.0312 thr=0.0008 age=0.10
+[pid_controller_node-1] [INFO] [1797273564.503508319] [pid_controller_node]: [THROTTLE LOW] idx=177 lap=0 v_est=0.644 v_target=0.400 ff=0.0320 pid=-0.0330 thr=0.0000 age=0.01
+[pid_controller_node-1] [INFO] [1797273566.903443253] [pid_controller_node]: [THROTTLE LOW] idx=187 lap=0 v_est=0.636 v_target=0.400 ff=0.0320 pid=-0.0323 thr=0.0000 age=0.00
+[pid_controller_node-1] [INFO] [1797273569.504775041] [pid_controller_node]: [THROTTLE LOW] idx=198 lap=0 v_est=0.650 v_target=0.400 ff=0.0320 pid=-0.0339 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797273572.203918953] [pid_controller_node]: [THROTTLE LOW] idx=212 lap=0 v_est=0.681 v_target=0.400 ff=0.0320 pid=-0.0372 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797273575.004181373] [pid_controller_node]: [THROTTLE LOW] idx=222 lap=0 v_est=0.659 v_target=0.400 ff=0.0320 pid=-0.0348 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797273577.203859652] [pid_controller_node]: [S CURVE] idx=231 lap=0 v=0.365 cte=0.074 heading=-3.3 steer_raw=-0.108 steer=-0.108 lookahead=1.301 rate=2.01 age=0.088
+[pid_controller_node-1] [INFO] [1797273577.803719342] [pid_controller_node]: [S CURVE] idx=235 lap=0 v=0.671 cte=0.074 heading=2.1 steer_raw=-0.021 steer=-0.021 lookahead=1.323 rate=2.16 age=0.056
+[pid_controller_node-1] [INFO] [1797273577.804528767] [pid_controller_node]: [THROTTLE LOW] idx=235 lap=0 v_est=0.671 v_target=0.400 ff=0.0320 pid=-0.0362 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797273578.307777004] [pid_controller_node]: [S CURVE] idx=237 lap=0 v=0.668 cte=0.068 heading=2.4 steer_raw=-0.008 steer=-0.008 lookahead=1.342 rate=2.28 age=0.160
+[pid_controller_node-1] [INFO] [1797273578.903106233] [pid_controller_node]: [S CURVE] idx=236 lap=0 v=0.372 cte=0.070 heading=2.4 steer_raw=-0.013 steer=-0.013 lookahead=1.332 rate=2.22 age=0.150
+[pid_controller_node-1] [INFO] [1797273579.403370395] [pid_controller_node]: [S CURVE] idx=238 lap=0 v=0.161 cte=0.064 heading=2.4 steer_raw=-0.004 steer=-0.004 lookahead=1.353 rate=2.35 age=0.033
+[pid_controller_node-1] [INFO] [1797273580.002922332] [pid_controller_node]: [S CURVE] idx=243 lap=0 v=0.399 cte=0.039 heading=2.6 steer_raw=0.018 steer=0.018 lookahead=1.408 rate=2.72 age=0.031
+[pid_controller_node-1] [INFO] [1797273580.403163188] [pid_controller_node]: [THROTTLE LOW] idx=246 lap=0 v_est=0.624 v_target=0.400 ff=0.0320 pid=-0.0312 thr=0.0008 age=0.03
+[pid_controller_node-1] [INFO] [1797273580.603386894] [pid_controller_node]: [S CURVE] idx=247 lap=0 v=0.697 cte=0.020 heading=2.2 steer_raw=0.025 steer=0.025 lookahead=1.441 rate=2.94 age=0.041
+[pid_controller_node-1] [INFO] [1797273581.204048763] [pid_controller_node]: [S CURVE] idx=248 lap=0 v=0.579 cte=0.018 heading=2.1 steer_raw=0.025 steer=0.025 lookahead=1.446 rate=2.97 age=0.049
+[pid_controller_node-1] [INFO] [1797273581.803180771] [pid_controller_node]: [S CURVE] idx=247 lap=0 v=0.231 cte=0.018 heading=2.1 steer_raw=0.025 steer=0.025 lookahead=1.441 rate=2.94 age=0.023
+[pid_controller_node-1] [INFO] [1797273582.307622869] [pid_controller_node]: [S CURVE] idx=249 lap=0 v=0.155 cte=0.012 heading=1.7 steer_raw=0.024 steer=0.024 lookahead=1.449 rate=2.99 age=0.132
+[pid_controller_node-1] [INFO] [1797273582.902937593] [pid_controller_node]: [S CURVE] idx=255 lap=0 v=0.413 cte=0.001 heading=0.7 steer_raw=0.033 steer=0.033 lookahead=1.450 rate=3.00 age=0.147
+[pid_controller_node-1] [INFO] [1797273583.203988375] [pid_controller_node]: [THROTTLE LOW] idx=257 lap=0 v_est=0.649 v_target=0.400 ff=0.0320 pid=-0.0337 thr=0.0000 age=0.05
+[pid_controller_node-1] [INFO] [1797273583.403343398] [pid_controller_node]: [S CURVE] idx=258 lap=0 v=0.700 cte=-0.002 heading=0.2 steer_raw=0.151 steer=0.151 lookahead=1.450 rate=3.00 age=0.010
+[pid_controller_node-1] [INFO] [1797273583.903765805] [pid_controller_node]: [S CURVE] idx=259 lap=0 v=0.648 cte=-0.001 heading=-1.4 steer_raw=0.190 steer=0.190 lookahead=1.450 rate=3.00 age=0.113
+[pid_controller_node-1] [INFO] [1797273584.503818426] [pid_controller_node]: [S CURVE] idx=259 lap=0 v=0.320 cte=-0.002 heading=-0.8 steer_raw=0.190 steer=0.190 lookahead=1.450 rate=3.00 age=0.117
+[pid_controller_node-1] [INFO] [1797273585.003465888] [pid_controller_node]: [S CURVE] idx=261 lap=0 v=0.168 cte=0.007 heading=-4.0 steer_raw=0.235 steer=0.235 lookahead=1.450 rate=3.00 age=0.022
+[pid_controller_node-1] [INFO] [1797273585.503884247] [pid_controller_node]: [S CURVE] idx=265 lap=0 v=0.326 cte=0.059 heading=-11.5 steer_raw=0.196 steer=0.196 lookahead=1.450 rate=3.00 age=0.133
+[pid_controller_node-1] [INFO] [1797273586.003150551] [pid_controller_node]: [THROTTLE LOW] idx=270 lap=0 v_est=0.657 v_target=0.400 ff=0.0320 pid=-0.0347 thr=0.0000 age=0.04
+[pid_controller_node-1] [INFO] [1797273586.102901314] [pid_controller_node]: [S CURVE] idx=271 lap=0 v=0.657 cte=0.153 heading=8.6 steer_raw=-0.021 steer=-0.021 lookahead=1.448 rate=2.99 age=0.141
+[pid_controller_node-1] [INFO] [1797273586.603860109] [pid_controller_node]: [S CURVE] idx=272 lap=0 v=0.643 cte=0.144 heading=15.9 steer_raw=-0.060 steer=-0.060 lookahead=1.443 rate=2.95 age=0.061
+[pid_controller_node-1] [INFO] [1797273587.203931666] [pid_controller_node]: [S CURVE] idx=272 lap=0 v=0.303 cte=0.148 heading=15.8 steer_raw=-0.061 steer=-0.061 lookahead=1.443 rate=2.95 age=0.074
+[pid_controller_node-1] [INFO] [1797273587.804683748] [pid_controller_node]: [S CURVE] idx=274 lap=0 v=0.170 cte=0.053 heading=35.7 steer_raw=-0.100 steer=-0.100 lookahead=1.424 rate=2.82 age=0.074
+[pid_controller_node-1] [INFO] [1797273588.308367667] [pid_controller_node]: [S CURVE] idx=278 lap=0 v=0.344 cte=-0.165 heading=11.8 steer_raw=-0.245 steer=-0.245 lookahead=1.368 rate=2.45 age=0.184
+[pid_controller_node-1] [INFO] [1797273588.803262045] [pid_controller_node]: [THROTTLE LOW] idx=284 lap=0 v_est=0.677 v_target=0.400 ff=0.0320 pid=-0.0368 thr=0.0000 age=0.05
+[pid_controller_node-1] [INFO] [1797273588.903189542] [pid_controller_node]: [S CURVE] idx=284 lap=0 v=0.677 cte=-0.126 heading=-8.2 steer_raw=-0.539 steer=-0.539 lookahead=1.302 rate=2.01 age=0.148
+[pid_controller_node-1] [INFO] [1797273589.403559538] [pid_controller_node]: [S CURVE] idx=285 lap=0 v=0.628 cte=-0.122 heading=-8.5 steer_raw=-0.560 steer=-0.560 lookahead=1.300 rate=2.00 age=0.064
+[pid_controller_node-1] [INFO] [1797273590.003194244] [pid_controller_node]: [S CURVE] idx=284 lap=0 v=0.286 cte=-0.123 heading=-8.6 steer_raw=-0.555 steer=-0.555 lookahead=1.302 rate=2.01 age=0.084
+[pid_controller_node-1] [INFO] [1797273591.603427872] [pid_controller_node]: [THROTTLE LOW] idx=296 lap=0 v_est=0.648 v_target=0.400 ff=0.0320 pid=-0.0338 thr=0.0000 age=0.04
+[pid_controller_node-1] [INFO] [1797273594.204418440] [pid_controller_node]: [THROTTLE LOW] idx=305 lap=0 v_est=0.651 v_target=0.400 ff=0.0320 pid=-0.0345 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797273597.004046680] [pid_controller_node]: [THROTTLE LOW] idx=318 lap=0 v_est=0.674 v_target=0.400 ff=0.0320 pid=-0.0367 thr=0.0000 age=0.04
+[pid_controller_node-1] [INFO] [1797273599.503004941] [pid_controller_node]: [THROTTLE LOW] idx=327 lap=0 v_est=0.635 v_target=0.400 ff=0.0320 pid=-0.0323 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797273602.326453597] [pid_controller_node]: [THROTTLE LOW] idx=340 lap=0 v_est=0.636 v_target=0.400 ff=0.0320 pid=-0.0324 thr=0.0000 age=0.11
+[pid_controller_node-1] [INFO] [1797273605.204174773] [pid_controller_node]: [THROTTLE LOW] idx=353 lap=0 v_est=0.696 v_target=0.400 ff=0.0320 pid=-0.0387 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797273607.905142061] [pid_controller_node]: [THROTTLE LOW] idx=363 lap=0 v_est=0.640 v_target=0.400 ff=0.0320 pid=-0.0327 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797273610.003585383] [pid_controller_node]: 🏁 Lap 1 completed | time: 84.600 s
+[pid_controller_node-1] [INFO] [1797273610.403414439] [pid_controller_node]: [THROTTLE LOW] idx=0 lap=1 v_est=0.682 v_target=0.400 ff=0.0320 pid=-0.0374 thr=0.0000 age=0.05
+[pid_controller_node-1] [INFO] [1797273613.002975806] [pid_controller_node]: [THROTTLE LOW] idx=10 lap=1 v_est=0.696 v_target=0.400 ff=0.0320 pid=-0.0386 thr=0.0000 age=0.01
+[pid_controller_node-1] [INFO] [1797273615.504032252] [pid_controller_node]: [THROTTLE LOW] idx=20 lap=1 v_est=0.643 v_target=0.400 ff=0.0320 pid=-0.0332 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797273618.314780406] [pid_controller_node]: [THROTTLE LOW] idx=34 lap=1 v_est=0.708 v_target=0.400 ff=0.0320 pid=-0.0400 thr=0.0000 age=0.05
+[pid_controller_node-1] [INFO] [1797273620.903148679] [pid_controller_node]: [THROTTLE LOW] idx=46 lap=1 v_est=0.630 v_target=0.400 ff=0.0320 pid=-0.0314 thr=0.0006 age=0.01
+[pid_controller_node-1] [INFO] [1797273623.604236559] [pid_controller_node]: [THROTTLE LOW] idx=57 lap=1 v_est=0.654 v_target=0.400 ff=0.0320 pid=-0.0345 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797273626.203345220] [pid_controller_node]: [THROTTLE LOW] idx=69 lap=1 v_est=0.667 v_target=0.400 ff=0.0320 pid=-0.0358 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797273628.902911152] [pid_controller_node]: [THROTTLE LOW] idx=82 lap=1 v_est=0.693 v_target=0.400 ff=0.0320 pid=-0.0381 thr=0.0000 age=0.04
+[pid_controller_node-1] [INFO] [1797273631.702991584] [pid_controller_node]: [THROTTLE LOW] idx=94 lap=1 v_est=0.688 v_target=0.400 ff=0.0320 pid=-0.0378 thr=0.0000 age=0.00
+[pid_controller_node-1] [INFO] [1797273634.603493235] [pid_controller_node]: [THROTTLE LOW] idx=107 lap=1 v_est=0.698 v_target=0.400 ff=0.0320 pid=-0.0390 thr=0.0000 age=0.01
+[pid_controller_node-1] [INFO] [1797273637.403411967] [pid_controller_node]: [THROTTLE LOW] idx=119 lap=1 v_est=0.703 v_target=0.400 ff=0.0320 pid=-0.0396 thr=0.0000 age=0.10
+[pid_controller_node-1] [INFO] [1797273639.902895639] [pid_controller_node]: [THROTTLE LOW] idx=130 lap=1 v_est=0.658 v_target=0.400 ff=0.0320 pid=-0.0347 thr=0.0000 age=0.01
+[pid_controller_node-1] [INFO] [1797273642.603051253] [pid_controller_node]: [THROTTLE LOW] idx=141 lap=1 v_est=0.645 v_target=0.400 ff=0.0320 pid=-0.0333 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797273645.308747984] [pid_controller_node]: [THROTTLE LOW] idx=153 lap=1 v_est=0.627 v_target=0.400 ff=0.0320 pid=-0.0315 thr=0.0005 age=0.03
+[pid_controller_node-1] [INFO] [1797273648.202784153] [pid_controller_node]: [THROTTLE LOW] idx=163 lap=1 v_est=0.680 v_target=0.400 ff=0.0320 pid=-0.0371 thr=0.0000 age=0.01
+[pid_controller_node-1] [INFO] [1797273650.803516839] [pid_controller_node]: [THROTTLE LOW] idx=175 lap=1 v_est=0.704 v_target=0.400 ff=0.0320 pid=-0.0393 thr=0.0000 age=0.05
+[pid_controller_node-1] [INFO] [1797273653.318063264] [pid_controller_node]: [THROTTLE LOW] idx=186 lap=1 v_est=0.721 v_target=0.400 ff=0.0320 pid=-0.0412 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797273655.903356114] [pid_controller_node]: [THROTTLE LOW] idx=197 lap=1 v_est=0.713 v_target=0.400 ff=0.0320 pid=-0.0403 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797273658.804009010] [pid_controller_node]: [THROTTLE LOW] idx=212 lap=1 v_est=0.715 v_target=0.400 ff=0.0320 pid=-0.0410 thr=0.0000 age=0.10
+[pid_controller_node-1] [INFO] [1797273661.503693517] [pid_controller_node]: [THROTTLE LOW] idx=222 lap=1 v_est=0.683 v_target=0.400 ff=0.0320 pid=-0.0374 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797273663.603089519] [pid_controller_node]: [S CURVE] idx=230 lap=1 v=0.368 cte=0.075 heading=-3.9 steer_raw=-0.122 steer=-0.122 lookahead=1.300 rate=2.00 age=0.045
+[pid_controller_node-1] [INFO] [1797273664.103042280] [pid_controller_node]: [S CURVE] idx=234 lap=1 v=0.608 cte=0.080 heading=1.3 steer_raw=-0.037 steer=-0.037 lookahead=1.316 rate=2.10 age=0.148
+[pid_controller_node-1] [INFO] [1797273664.203303550] [pid_controller_node]: [THROTTLE LOW] idx=235 lap=1 v_est=0.690 v_target=0.400 ff=0.0320 pid=-0.0382 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797273664.703177544] [pid_controller_node]: [S CURVE] idx=236 lap=1 v=0.691 cte=0.070 heading=2.8 steer_raw=-0.005 steer=-0.005 lookahead=1.332 rate=2.22 age=0.104
+[pid_controller_node-1] [INFO] [1797273665.203112079] [pid_controller_node]: [S CURVE] idx=236 lap=1 v=0.498 cte=0.069 heading=2.8 steer_raw=-0.005 steer=-0.005 lookahead=1.332 rate=2.22 age=0.182
+[pid_controller_node-1] [INFO] [1797273665.703977313] [pid_controller_node]: [S CURVE] idx=236 lap=1 v=0.184 cte=0.070 heading=2.8 steer_raw=-0.005 steer=-0.005 lookahead=1.332 rate=2.22 age=0.107
+[pid_controller_node-1] [INFO] [1797273666.308642647] [pid_controller_node]: [S CURVE] idx=241 lap=1 v=0.281 cte=0.047 heading=2.7 steer_raw=0.013 steer=0.013 lookahead=1.386 rate=2.57 age=0.099
+[pid_controller_node-1] [INFO] [1797273666.803224925] [pid_controller_node]: [THROTTLE LOW] idx=245 lap=1 v_est=0.632 v_target=0.400 ff=0.0320 pid=-0.0317 thr=0.0003 age=0.00
+[pid_controller_node-1] [INFO] [1797273666.904171978] [pid_controller_node]: [S CURVE] idx=246 lap=1 v=0.632 cte=0.021 heading=2.3 steer_raw=0.025 steer=0.025 lookahead=1.434 rate=2.90 age=0.105
+[pid_controller_node-1] [INFO] [1797273667.502836836] [pid_controller_node]: [S CURVE] idx=248 lap=1 v=0.686 cte=0.014 heading=1.9 steer_raw=0.025 steer=0.025 lookahead=1.446 rate=2.97 age=0.121
+[pid_controller_node-1] [INFO] [1797273668.103034433] [pid_controller_node]: [S CURVE] idx=247 lap=1 v=0.354 cte=0.016 heading=2.0 steer_raw=0.025 steer=0.025 lookahead=1.441 rate=2.94 age=0.131
+[pid_controller_node-1] [INFO] [1797273668.603194456] [pid_controller_node]: [S CURVE] idx=248 lap=1 v=0.165 cte=0.014 heading=1.9 steer_raw=0.025 steer=0.025 lookahead=1.446 rate=2.97 age=0.213
+[pid_controller_node-1] [INFO] [1797273669.203186413] [pid_controller_node]: [S CURVE] idx=254 lap=1 v=0.409 cte=-0.000 heading=0.6 steer_raw=0.022 steer=0.022 lookahead=1.450 rate=3.00 age=0.003
+[pid_controller_node-1] [INFO] [1797273669.602705265] [pid_controller_node]: [THROTTLE LOW] idx=257 lap=1 v_est=0.649 v_target=0.400 ff=0.0320 pid=-0.0334 thr=0.0000 age=0.01
+[pid_controller_node-1] [INFO] [1797273669.803118181] [pid_controller_node]: [S CURVE] idx=258 lap=1 v=0.722 cte=-0.003 heading=0.1 steer_raw=0.148 steer=0.148 lookahead=1.450 rate=3.00 age=0.015
+[pid_controller_node-1] [INFO] [1797273670.307504569] [pid_controller_node]: [S CURVE] idx=259 lap=1 v=0.688 cte=-0.002 heading=-1.2 steer_raw=0.191 steer=0.191 lookahead=1.450 rate=3.00 age=0.125
+[pid_controller_node-1] [INFO] [1797273670.902824069] [pid_controller_node]: [S CURVE] idx=259 lap=1 v=0.345 cte=-0.003 heading=-0.7 steer_raw=0.189 steer=0.189 lookahead=1.450 rate=3.00 age=0.149
+[pid_controller_node-1] [INFO] [1797273671.403029304] [pid_controller_node]: [S CURVE] idx=260 lap=1 v=0.147 cte=0.003 heading=-3.1 steer_raw=0.217 steer=0.217 lookahead=1.450 rate=3.00 age=0.042
+[pid_controller_node-1] [INFO] [1797273671.903102173] [pid_controller_node]: [S CURVE] idx=264 lap=1 v=0.299 cte=0.048 heading=-9.9 steer_raw=0.221 steer=0.221 lookahead=1.450 rate=3.00 age=0.168
+[pid_controller_node-1] [INFO] [1797273672.403105592] [pid_controller_node]: [THROTTLE LOW] idx=270 lap=1 v_est=0.643 v_target=0.400 ff=0.0320 pid=-0.0331 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797273672.503024387] [pid_controller_node]: [S CURVE] idx=271 lap=1 v=0.643 cte=0.155 heading=9.4 steer_raw=-0.007 steer=-0.007 lookahead=1.448 rate=2.99 age=0.134
+[pid_controller_node-1] [INFO] [1797273673.003180269] [pid_controller_node]: [S CURVE] idx=272 lap=1 v=0.678 cte=0.138 heading=16.1 steer_raw=-0.057 steer=-0.057 lookahead=1.443 rate=2.95 age=0.058
+[pid_controller_node-1] [INFO] [1797273673.603762072] [pid_controller_node]: [S CURVE] idx=272 lap=1 v=0.338 cte=0.142 heading=16.0 steer_raw=-0.057 steer=-0.057 lookahead=1.443 rate=2.95 age=0.074
+[pid_controller_node-1] [INFO] [1797273674.103494005] [pid_controller_node]: [S CURVE] idx=273 lap=1 v=0.162 cte=0.117 heading=25.6 steer_raw=-0.074 steer=-0.074 lookahead=1.434 rate=2.90 age=0.170
+[pid_controller_node-1] [INFO] [1797273674.702744535] [pid_controller_node]: [S CURVE] idx=279 lap=1 v=0.437 cte=-0.188 heading=4.5 steer_raw=-0.271 steer=-0.271 lookahead=1.353 rate=2.35 age=0.014
+[pid_controller_node-1] [INFO] [1797273675.103165649] [pid_controller_node]: [THROTTLE LOW] idx=283 lap=1 v_est=0.676 v_target=0.400 ff=0.0320 pid=-0.0367 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797273675.203326348] [pid_controller_node]: [S CURVE] idx=284 lap=1 v=0.676 cte=-0.140 heading=-10.7 steer_raw=-0.531 steer=-0.531 lookahead=1.302 rate=2.01 age=0.120
+[pid_controller_node-1] [INFO] [1797273675.802813382] [pid_controller_node]: [S CURVE] idx=285 lap=1 v=0.666 cte=-0.120 heading=-7.2 steer_raw=-0.562 steer=-0.562 lookahead=1.300 rate=2.00 age=0.130
+[pid_controller_node-1] [INFO] [1797273676.308601097] [pid_controller_node]: [S CURVE] idx=284 lap=1 v=0.311 cte=-0.129 heading=-9.9 steer_raw=-0.557 steer=-0.557 lookahead=1.302 rate=2.01 age=0.069
+[pid_controller_node-1] [INFO] [1797273677.803217179] [pid_controller_node]: [THROTTLE LOW] idx=296 lap=1 v_est=0.682 v_target=0.400 ff=0.0320 pid=-0.0372 thr=0.0000 age=0.04
+[pid_controller_node-1] [INFO] [1797273680.308050792] [pid_controller_node]: [THROTTLE LOW] idx=305 lap=1 v_est=0.685 v_target=0.400 ff=0.0320 pid=-0.0373 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797273683.103804873] [pid_controller_node]: [THROTTLE LOW] idx=318 lap=1 v_est=0.678 v_target=0.400 ff=0.0320 pid=-0.0371 thr=0.0000 age=0.10
+[pid_controller_node-1] [INFO] [1797273685.703146148] [pid_controller_node]: [THROTTLE LOW] idx=328 lap=1 v_est=0.696 v_target=0.400 ff=0.0320 pid=-0.0386 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797273688.308040216] [pid_controller_node]: [THROTTLE LOW] idx=340 lap=1 v_est=0.697 v_target=0.400 ff=0.0320 pid=-0.0388 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797273690.903441571] [pid_controller_node]: [THROTTLE LOW] idx=351 lap=1 v_est=0.638 v_target=0.400 ff=0.0320 pid=-0.0326 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797273693.603767032] [pid_controller_node]: [THROTTLE LOW] idx=362 lap=1 v_est=0.650 v_target=0.400 ff=0.0320 pid=-0.0337 thr=0.0000 age=0.05
+[pid_controller_node-1] [INFO] [1797273696.103262481] [pid_controller_node]: 🏁 Lap 2 completed | time: 86.100 s
+[pid_controller_node-1] [INFO] [1797273696.203353845] [pid_controller_node]: [THROTTLE LOW] idx=372 lap=2 v_est=0.688 v_target=0.400 ff=0.0320 pid=-0.0377 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797273698.703014703] [pid_controller_node]: [THROTTLE LOW] idx=9 lap=2 v_est=0.703 v_target=0.400 ff=0.0320 pid=-0.0393 thr=0.0000 age=0.00
+[pid_controller_node-1] [INFO] [1797273701.502968437] [pid_controller_node]: [THROTTLE LOW] idx=20 lap=2 v_est=0.682 v_target=0.400 ff=0.0320 pid=-0.0372 thr=0.0000 age=0.01
+[pid_controller_node-1] [INFO] [1797273704.315916655] [pid_controller_node]: [THROTTLE LOW] idx=34 lap=2 v_est=0.705 v_target=0.400 ff=0.0320 pid=-0.0399 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797273706.803306067] [pid_controller_node]: [THROTTLE LOW] idx=45 lap=2 v_est=0.634 v_target=0.400 ff=0.0320 pid=-0.0321 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797273709.402876061] [pid_controller_node]: [THROTTLE LOW] idx=57 lap=2 v_est=0.687 v_target=0.400 ff=0.0320 pid=-0.0378 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797273711.903265499] [pid_controller_node]: [THROTTLE LOW] idx=68 lap=2 v_est=0.628 v_target=0.400 ff=0.0320 pid=-0.0314 thr=0.0006 age=0.05
+[pid_controller_node-1] [INFO] [1797273714.803856566] [pid_controller_node]: [THROTTLE LOW] idx=82 lap=2 v_est=0.731 v_target=0.400 ff=0.0320 pid=-0.0423 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797273717.403576338] [pid_controller_node]: [THROTTLE LOW] idx=94 lap=2 v_est=0.677 v_target=0.400 ff=0.0320 pid=-0.0367 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797273720.203302094] [pid_controller_node]: [THROTTLE LOW] idx=107 lap=2 v_est=0.696 v_target=0.400 ff=0.0320 pid=-0.0385 thr=0.0000 age=0.10
+[pid_controller_node-1] [INFO] [1797273722.803358108] [pid_controller_node]: [THROTTLE LOW] idx=117 lap=2 v_est=0.683 v_target=0.400 ff=0.0320 pid=-0.0375 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797273725.403387702] [pid_controller_node]: [THROTTLE LOW] idx=129 lap=2 v_est=0.634 v_target=0.400 ff=0.0320 pid=-0.0323 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797273728.103263077] [pid_controller_node]: [THROTTLE LOW] idx=140 lap=2 v_est=0.655 v_target=0.400 ff=0.0320 pid=-0.0344 thr=0.0000 age=0.04
+[pid_controller_node-1] [INFO] [1797273731.002859369] [pid_controller_node]: [THROTTLE LOW] idx=152 lap=2 v_est=0.683 v_target=0.400 ff=0.0320 pid=-0.0376 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797273733.503332507] [pid_controller_node]: [THROTTLE LOW] idx=160 lap=2 v_est=0.652 v_target=0.400 ff=0.0320 pid=-0.0340 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797273736.308500636] [pid_controller_node]: [THROTTLE LOW] idx=173 lap=2 v_est=0.676 v_target=0.400 ff=0.0320 pid=-0.0367 thr=0.0000 age=0.10
+[pid_controller_node-1] [INFO] [1797273738.903216047] [pid_controller_node]: [THROTTLE LOW] idx=184 lap=2 v_est=0.711 v_target=0.400 ff=0.0320 pid=-0.0405 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797273741.503311747] [pid_controller_node]: [THROTTLE LOW] idx=195 lap=2 v_est=0.728 v_target=0.400 ff=0.0320 pid=-0.0423 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797273744.003881979] [pid_controller_node]: [THROTTLE LOW] idx=207 lap=2 v_est=0.639 v_target=0.400 ff=0.0320 pid=-0.0326 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797273746.802985539] [pid_controller_node]: [THROTTLE LOW] idx=218 lap=2 v_est=0.653 v_target=0.400 ff=0.0320 pid=-0.0340 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797273749.402961286] [pid_controller_node]: [S CURVE] idx=230 lap=2 v=0.553 cte=0.079 heading=-2.8 steer_raw=-0.109 steer=-0.109 lookahead=1.300 rate=2.00 age=0.138
+[pid_controller_node-1] [INFO] [1797273749.502915164] [pid_controller_node]: [THROTTLE LOW] idx=231 lap=2 v_est=0.661 v_target=0.400 ff=0.0320 pid=-0.0351 thr=0.0000 age=0.04
+[pid_controller_node-1] [INFO] [1797273749.903058424] [pid_controller_node]: [S CURVE] idx=232 lap=2 v=0.718 cte=0.080 heading=0.8 steer_raw=-0.050 steer=-0.050 lookahead=1.304 rate=2.03 age=0.027
+[pid_controller_node-1] [INFO] [1797273750.503080256] [pid_controller_node]: [S CURVE] idx=232 lap=2 v=0.445 cte=0.080 heading=0.7 steer_raw=-0.050 steer=-0.050 lookahead=1.304 rate=2.03 age=0.029
+[pid_controller_node-1] [INFO] [1797273751.003052806] [pid_controller_node]: [S CURVE] idx=233 lap=2 v=0.220 cte=0.079 heading=0.8 steer_raw=-0.042 steer=-0.042 lookahead=1.309 rate=2.06 age=0.150
+[pid_controller_node-1] [INFO] [1797273751.503592105] [pid_controller_node]: [S CURVE] idx=236 lap=2 v=0.224 cte=0.070 heading=2.0 steer_raw=-0.017 steer=-0.017 lookahead=1.332 rate=2.22 age=0.021
+[pid_controller_node-1] [INFO] [1797273752.102875279] [pid_controller_node]: [S CURVE] idx=242 lap=2 v=0.580 cte=0.040 heading=3.3 steer_raw=0.027 steer=0.027 lookahead=1.397 rate=2.65 age=0.035
+[pid_controller_node-1] [INFO] [1797273752.310524762] [pid_controller_node]: [THROTTLE LOW] idx=243 lap=2 v_est=0.680 v_target=0.400 ff=0.0320 pid=-0.0370 thr=0.0000 age=0.05
+[pid_controller_node-1] [INFO] [1797273752.603668737] [pid_controller_node]: [S CURVE] idx=245 lap=2 v=0.731 cte=0.024 heading=2.9 steer_raw=0.031 steer=0.031 lookahead=1.427 rate=2.84 age=0.114
+[pid_controller_node-1] [INFO] [1797273753.203061440] [pid_controller_node]: [S CURVE] idx=245 lap=2 v=0.550 cte=0.024 heading=2.9 steer_raw=0.031 steer=0.031 lookahead=1.427 rate=2.84 age=0.113
+[pid_controller_node-1] [INFO] [1797273753.803702750] [pid_controller_node]: [S CURVE] idx=245 lap=2 v=0.202 cte=0.024 heading=2.9 steer_raw=0.032 steer=0.032 lookahead=1.427 rate=2.84 age=0.130
+[pid_controller_node-1] [INFO] [1797273754.311063355] [pid_controller_node]: [S CURVE] idx=247 lap=2 v=0.171 cte=0.013 heading=2.3 steer_raw=0.030 steer=0.030 lookahead=1.441 rate=2.94 age=0.219
+[pid_controller_node-1] [INFO] [1797273754.903219106] [pid_controller_node]: [S CURVE] idx=253 lap=2 v=0.488 cte=-0.003 heading=0.6 steer_raw=0.017 steer=0.017 lookahead=1.450 rate=3.00 age=0.144
+[pid_controller_node-1] [INFO] [1797273755.002770124] [pid_controller_node]: [THROTTLE LOW] idx=254 lap=2 v_est=0.650 v_target=0.400 ff=0.0320 pid=-0.0336 thr=0.0000 age=0.01
+[pid_controller_node-1] [INFO] [1797273755.403553636] [pid_controller_node]: [S CURVE] idx=257 lap=2 v=0.744 cte=-0.004 heading=-0.5 steer_raw=0.091 steer=0.091 lookahead=1.450 rate=3.00 age=0.189
+[pid_controller_node-1] [INFO] [1797273756.003238309] [pid_controller_node]: [S CURVE] idx=256 lap=2 v=0.522 cte=-0.005 heading=0.1 steer_raw=0.068 steer=0.068 lookahead=1.450 rate=3.00 age=0.016
+[pid_controller_node-1] [INFO] [1797273756.503541938] [pid_controller_node]: [S CURVE] idx=256 lap=2 v=0.265 cte=-0.005 heading=-0.0 steer_raw=0.068 steer=0.068 lookahead=1.450 rate=3.00 age=0.070
+[pid_controller_node-1] [INFO] [1797273757.102961504] [pid_controller_node]: [S CURVE] idx=259 lap=2 v=0.166 cte=0.000 heading=-1.7 steer_raw=0.175 steer=0.175 lookahead=1.450 rate=3.00 age=0.096
+[pid_controller_node-1] [INFO] [1797273757.603403324] [pid_controller_node]: [S CURVE] idx=263 lap=2 v=0.357 cte=0.026 heading=-6.1 steer_raw=0.264 steer=0.264 lookahead=1.450 rate=3.00 age=0.185
+[pid_controller_node-1] [INFO] [1797273758.003383134] [pid_controller_node]: [THROTTLE LOW] idx=267 lap=2 v_est=0.711 v_target=0.400 ff=0.0320 pid=-0.0399 thr=0.0000 age=0.01
+[pid_controller_node-1] [INFO] [1797273758.202814443] [pid_controller_node]: [S CURVE] idx=268 lap=2 v=0.745 cte=0.112 heading=-8.2 steer_raw=0.151 steer=0.151 lookahead=1.450 rate=3.00 age=0.008
+[pid_controller_node-1] [INFO] [1797273758.703003081] [pid_controller_node]: [S CURVE] idx=269 lap=2 v=0.628 cte=0.121 heading=-2.1 steer_raw=0.112 steer=0.112 lookahead=1.450 rate=3.00 age=0.120
+[pid_controller_node-1] [INFO] [1797273759.307839983] [pid_controller_node]: [S CURVE] idx=269 lap=2 v=0.269 cte=0.120 heading=-1.8 steer_raw=0.112 steer=0.112 lookahead=1.450 rate=3.00 age=0.155
+[pid_controller_node-1] [INFO] [1797273759.903052878] [pid_controller_node]: [S CURVE] idx=273 lap=2 v=0.189 cte=0.089 heading=27.4 steer_raw=-0.024 steer=-0.024 lookahead=1.434 rate=2.90 age=0.115
+[pid_controller_node-1] [INFO] [1797273760.502939435] [pid_controller_node]: [S CURVE] idx=278 lap=2 v=0.516 cte=-0.204 heading=9.6 steer_raw=-0.277 steer=-0.277 lookahead=1.368 rate=2.45 age=0.152
+[pid_controller_node-1] [INFO] [1797273760.603256851] [pid_controller_node]: [THROTTLE LOW] idx=280 lap=2 v_est=0.631 v_target=0.400 ff=0.0320 pid=-0.0319 thr=0.0001 age=0.06
+[pid_controller_node-1] [INFO] [1797273761.003527330] [pid_controller_node]: [S CURVE] idx=282 lap=2 v=0.735 cte=-0.188 heading=-16.7 steer_raw=-0.491 steer=-0.491 lookahead=1.316 rate=2.10 age=0.063
+[pid_controller_node-1] [INFO] [1797273761.603238008] [pid_controller_node]: [S CURVE] idx=282 lap=2 v=0.483 cte=-0.191 heading=-16.9 steer_raw=-0.488 steer=-0.488 lookahead=1.316 rate=2.10 age=0.078
+[pid_controller_node-1] [INFO] [1797273762.203069484] [pid_controller_node]: [S CURVE] idx=283 lap=2 v=0.162 cte=-0.178 heading=-15.5 steer_raw=-0.517 steer=-0.517 lookahead=1.307 rate=2.05 age=0.107
+[pid_controller_node-1] [INFO] [1797273763.309122152] [pid_controller_node]: [THROTTLE LOW] idx=293 lap=2 v_est=0.639 v_target=0.400 ff=0.0320 pid=-0.0329 thr=0.0000 age=0.05
+[pid_controller_node-1] [INFO] [1797273766.003190354] [pid_controller_node]: [THROTTLE LOW] idx=302 lap=2 v_est=0.686 v_target=0.400 ff=0.0320 pid=-0.0376 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797273768.903394854] [pid_controller_node]: [THROTTLE LOW] idx=316 lap=2 v_est=0.662 v_target=0.400 ff=0.0320 pid=-0.0355 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797273771.603632724] [pid_controller_node]: [THROTTLE LOW] idx=327 lap=2 v_est=0.675 v_target=0.400 ff=0.0320 pid=-0.0367 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797273774.309134775] [pid_controller_node]: [THROTTLE LOW] idx=338 lap=2 v_est=0.702 v_target=0.400 ff=0.0320 pid=-0.0396 thr=0.0000 age=0.10
+[pid_controller_node-1] [INFO] [1797273776.804157975] [pid_controller_node]: [THROTTLE LOW] idx=348 lap=2 v_est=0.639 v_target=0.400 ff=0.0320 pid=-0.0327 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797273779.502826433] [pid_controller_node]: [THROTTLE LOW] idx=360 lap=2 v_est=0.672 v_target=0.400 ff=0.0320 pid=-0.0363 thr=0.0000 age=0.04
+[pid_controller_node-1] [INFO] [1797273782.003123650] [pid_controller_node]: 🏁 Lap 3 completed | time: 85.900 s
+[pid_controller_node-1] [INFO] [1797273782.203138093] [pid_controller_node]: [THROTTLE LOW] idx=371 lap=3 v_est=0.705 v_target=0.400 ff=0.0320 pid=-0.0400 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797273784.703169482] [pid_controller_node]: [THROTTLE LOW] idx=7 lap=3 v_est=0.659 v_target=0.400 ff=0.0320 pid=-0.0349 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797273787.308242861] [pid_controller_node]: [THROTTLE LOW] idx=18 lap=3 v_est=0.685 v_target=0.400 ff=0.0320 pid=-0.0376 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797273790.003032832] [pid_controller_node]: [THROTTLE LOW] idx=30 lap=3 v_est=0.695 v_target=0.400 ff=0.0320 pid=-0.0385 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797273792.703474273] [pid_controller_node]: [THROTTLE LOW] idx=43 lap=3 v_est=0.706 v_target=0.400 ff=0.0320 pid=-0.0400 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797273795.203355786] [pid_controller_node]: [THROTTLE LOW] idx=54 lap=3 v_est=0.638 v_target=0.400 ff=0.0320 pid=-0.0326 thr=0.0000 age=0.04
+[pid_controller_node-1] [INFO] [1797273797.903051309] [pid_controller_node]: [THROTTLE LOW] idx=66 lap=3 v_est=0.668 v_target=0.400 ff=0.0320 pid=-0.0357 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797273800.603242118] [pid_controller_node]: [THROTTLE LOW] idx=79 lap=3 v_est=0.692 v_target=0.400 ff=0.0320 pid=-0.0382 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797273803.203621523] [pid_controller_node]: [THROTTLE LOW] idx=90 lap=3 v_est=0.697 v_target=0.400 ff=0.0320 pid=-0.0385 thr=0.0000 age=0.01
+[pid_controller_node-1] [INFO] [1797273805.903107812] [pid_controller_node]: [THROTTLE LOW] idx=103 lap=3 v_est=0.713 v_target=0.400 ff=0.0320 pid=-0.0406 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797273808.404149477] [pid_controller_node]: [THROTTLE LOW] idx=114 lap=3 v_est=0.647 v_target=0.400 ff=0.0320 pid=-0.0334 thr=0.0000 age=0.01
+[pid_controller_node-1] [INFO] [1797273811.203161536] [pid_controller_node]: [THROTTLE LOW] idx=125 lap=3 v_est=0.674 v_target=0.400 ff=0.0320 pid=-0.0363 thr=0.0000 age=0.10
+[pid_controller_node-1] [INFO] [1797273813.903161086] [pid_controller_node]: [THROTTLE LOW] idx=137 lap=3 v_est=0.695 v_target=0.400 ff=0.0320 pid=-0.0386 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797273816.603494429] [pid_controller_node]: [THROTTLE LOW] idx=148 lap=3 v_est=0.670 v_target=0.400 ff=0.0320 pid=-0.0359 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797273819.309397723] [pid_controller_node]: [THROTTLE LOW] idx=158 lap=3 v_est=0.673 v_target=0.400 ff=0.0320 pid=-0.0365 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797273821.803084779] [pid_controller_node]: [THROTTLE LOW] idx=168 lap=3 v_est=0.641 v_target=0.400 ff=0.0320 pid=-0.0332 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797273824.503522996] [pid_controller_node]: [THROTTLE LOW] idx=180 lap=3 v_est=0.685 v_target=0.400 ff=0.0320 pid=-0.0375 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797273827.103205101] [pid_controller_node]: [THROTTLE LOW] idx=191 lap=3 v_est=0.707 v_target=0.400 ff=0.0320 pid=-0.0397 thr=0.0000 age=0.00
+[pid_controller_node-1] [INFO] [1797273829.603058403] [pid_controller_node]: [THROTTLE LOW] idx=203 lap=3 v_est=0.621 v_target=0.400 ff=0.0320 pid=-0.0310 thr=0.0010 age=0.07
+[pid_controller_node-1] [INFO] [1797273832.309671561] [pid_controller_node]: [THROTTLE LOW] idx=215 lap=3 v_est=0.629 v_target=0.400 ff=0.0320 pid=-0.0316 thr=0.0004 age=0.07
+[pid_controller_node-1] [INFO] [1797273835.202776137] [pid_controller_node]: [THROTTLE LOW] idx=228 lap=3 v_est=0.692 v_target=0.400 ff=0.0320 pid=-0.0379 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797273835.403621811] [pid_controller_node]: [S CURVE] idx=230 lap=3 v=0.692 cte=0.047 heading=-2.7 steer_raw=-0.082 steer=-0.082 lookahead=1.300 rate=2.00 age=0.230
+[pid_controller_node-1] [INFO] [1797273836.003004540] [pid_controller_node]: [S CURVE] idx=231 lap=3 v=0.681 cte=0.046 heading=-0.5 steer_raw=-0.047 steer=-0.047 lookahead=1.301 rate=2.01 age=0.163
+[pid_controller_node-1] [INFO] [1797273836.503227135] [pid_controller_node]: [S CURVE] idx=231 lap=3 v=0.405 cte=0.046 heading=-0.7 steer_raw=-0.047 steer=-0.047 lookahead=1.301 rate=2.01 age=0.190
+[pid_controller_node-1] [INFO] [1797273837.003459453] [pid_controller_node]: [S CURVE] idx=231 lap=3 v=0.133 cte=0.046 heading=-0.4 steer_raw=-0.048 steer=-0.048 lookahead=1.301 rate=2.01 age=0.027
+[pid_controller_node-1] [INFO] [1797273837.503966600] [pid_controller_node]: [S CURVE] idx=236 lap=3 v=0.291 cte=0.043 heading=1.2 steer_raw=-0.011 steer=-0.011 lookahead=1.332 rate=2.22 age=0.070
+[pid_controller_node-1] [INFO] [1797273838.103271647] [pid_controller_node]: [S CURVE] idx=241 lap=3 v=0.594 cte=0.022 heading=2.3 steer_raw=0.022 steer=0.022 lookahead=1.386 rate=2.57 age=0.211
+[pid_controller_node-1] [INFO] [1797273838.203228974] [pid_controller_node]: [THROTTLE LOW] idx=242 lap=3 v_est=0.718 v_target=0.400 ff=0.0320 pid=-0.0411 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797273838.603468532] [pid_controller_node]: [S CURVE] idx=243 lap=3 v=0.763 cte=0.012 heading=2.4 steer_raw=0.030 steer=0.030 lookahead=1.408 rate=2.72 age=0.046
+[pid_controller_node-1] [INFO] [1797273839.203132911] [pid_controller_node]: [S CURVE] idx=244 lap=3 v=0.536 cte=0.008 heading=2.2 steer_raw=0.029 steer=0.029 lookahead=1.418 rate=2.78 age=0.216
+[pid_controller_node-1] [INFO] [1797273839.703258863] [pid_controller_node]: [S CURVE] idx=243 lap=3 v=0.146 cte=0.011 heading=2.4 steer_raw=0.030 steer=0.030 lookahead=1.408 rate=2.72 age=0.034
+[pid_controller_node-1] [INFO] [1797273840.307636213] [pid_controller_node]: [S CURVE] idx=246 lap=3 v=0.198 cte=-0.001 heading=1.5 steer_raw=0.026 steer=0.026 lookahead=1.434 rate=2.90 age=0.179
+[pid_controller_node-1] [INFO] [1797273840.903253262] [pid_controller_node]: [S CURVE] idx=253 lap=3 v=0.624 cte=-0.008 heading=-0.1 steer_raw=0.009 steer=0.009 lookahead=1.450 rate=3.00 age=0.083
+[pid_controller_node-1] [INFO] [1797273841.103458908] [pid_controller_node]: [THROTTLE LOW] idx=255 lap=3 v_est=0.742 v_target=0.400 ff=0.0320 pid=-0.0434 thr=0.0000 age=0.05
+[pid_controller_node-1] [INFO] [1797273841.403197547] [pid_controller_node]: [S CURVE] idx=256 lap=3 v=0.796 cte=-0.006 heading=-0.4 steer_raw=0.061 steer=0.061 lookahead=1.450 rate=3.00 age=0.149
+[pid_controller_node-1] [INFO] [1797273842.003401834] [pid_controller_node]: [S CURVE] idx=255 lap=3 v=0.494 cte=-0.006 heading=-0.5 steer_raw=0.022 steer=0.022 lookahead=1.450 rate=3.00 age=0.053
+[pid_controller_node-1] [INFO] [1797273842.503405953] [pid_controller_node]: [S CURVE] idx=255 lap=3 v=0.202 cte=-0.006 heading=-0.4 steer_raw=0.023 steer=0.023 lookahead=1.450 rate=3.00 age=0.098
+[pid_controller_node-1] [INFO] [1797273843.102946208] [pid_controller_node]: [S CURVE] idx=259 lap=3 v=0.217 cte=-0.001 heading=-1.0 steer_raw=0.188 steer=0.188 lookahead=1.450 rate=3.00 age=0.044
+[pid_controller_node-1] [INFO] [1797273843.603491203] [pid_controller_node]: [S CURVE] idx=264 lap=3 v=0.513 cte=0.023 heading=-5.5 steer_raw=0.297 steer=0.297 lookahead=1.450 rate=3.00 age=0.081
+[pid_controller_node-1] [INFO] [1797273843.803205313] [pid_controller_node]: [THROTTLE LOW] idx=266 lap=3 v_est=0.670 v_target=0.400 ff=0.0320 pid=-0.0356 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797273844.202821647] [pid_controller_node]: [S CURVE] idx=268 lap=3 v=0.800 cte=0.081 heading=-5.9 steer_raw=0.209 steer=0.209 lookahead=1.450 rate=3.00 age=0.036
+[pid_controller_node-1] [INFO] [1797273844.703901837] [pid_controller_node]: [S CURVE] idx=269 lap=3 v=0.610 cte=0.086 heading=1.1 steer_raw=0.168 steer=0.168 lookahead=1.450 rate=3.00 age=0.075
+[pid_controller_node-1] [INFO] [1797273845.309658813] [pid_controller_node]: [S CURVE] idx=268 lap=3 v=0.178 cte=0.079 heading=-5.6 steer_raw=0.207 steer=0.207 lookahead=1.450 rate=3.00 age=0.013
+[pid_controller_node-1] [INFO] [1797273845.903652036] [pid_controller_node]: [S CURVE] idx=271 lap=3 v=0.152 cte=0.068 heading=12.3 steer_raw=0.084 steer=0.084 lookahead=1.448 rate=2.99 age=0.150
+[pid_controller_node-1] [INFO] [1797273846.503081732] [pid_controller_node]: [S CURVE] idx=278 lap=3 v=0.538 cte=-0.228 heading=6.2 steer_raw=-0.300 steer=-0.300 lookahead=1.368 rate=2.45 age=0.140
+[pid_controller_node-1] [INFO] [1797273846.602968114] [pid_controller_node]: [THROTTLE LOW] idx=280 lap=3 v_est=0.626 v_target=0.400 ff=0.0320 pid=-0.0310 thr=0.0010 age=0.05
+[pid_controller_node-1] [INFO] [1797273847.003280741] [pid_controller_node]: [S CURVE] idx=282 lap=3 v=0.757 cte=-0.200 heading=-20.5 steer_raw=-0.532 steer=-0.532 lookahead=1.316 rate=2.10 age=0.059
+[pid_controller_node-1] [INFO] [1797273847.603256288] [pid_controller_node]: [S CURVE] idx=282 lap=3 v=0.517 cte=-0.201 heading=-20.6 steer_raw=-0.531 steer=-0.531 lookahead=1.316 rate=2.10 age=0.071
+[pid_controller_node-1] [INFO] [1797273848.203165719] [pid_controller_node]: [S CURVE] idx=282 lap=3 v=0.159 cte=-0.195 heading=-19.7 steer_raw=-0.531 steer=-0.531 lookahead=1.316 rate=2.10 age=0.053
+[pid_controller_node-1] [INFO] [1797273848.703385155] [pid_controller_node]: [S CURVE] idx=285 lap=3 v=0.170 cte=-0.132 heading=-8.2 steer_raw=-0.571 steer=-0.571 lookahead=1.300 rate=2.00 age=0.153
+[pid_controller_node-1] [INFO] [1797273849.403262939] [pid_controller_node]: [THROTTLE LOW] idx=294 lap=3 v_est=0.626 v_target=0.400 ff=0.0320 pid=-0.0312 thr=0.0008 age=0.02
+[pid_controller_node-1] [INFO] [1797273852.203252230] [pid_controller_node]: [THROTTLE LOW] idx=303 lap=3 v_est=0.674 v_target=0.400 ff=0.0320 pid=-0.0362 thr=0.0000 age=0.04
+[pid_controller_node-1] [INFO] [1797273855.203393358] [pid_controller_node]: [THROTTLE LOW] idx=318 lap=3 v_est=0.695 v_target=0.400 ff=0.0320 pid=-0.0386 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797273858.003430955] [pid_controller_node]: [THROTTLE LOW] idx=328 lap=3 v_est=0.686 v_target=0.400 ff=0.0320 pid=-0.0378 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797273860.802966233] [pid_controller_node]: [THROTTLE LOW] idx=341 lap=3 v_est=0.698 v_target=0.400 ff=0.0320 pid=-0.0392 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797273863.503055470] [pid_controller_node]: [THROTTLE LOW] idx=353 lap=3 v_est=0.667 v_target=0.400 ff=0.0320 pid=-0.0353 thr=0.0000 age=0.04
+[pid_controller_node-1] [INFO] [1797273866.310753163] [pid_controller_node]: [THROTTLE LOW] idx=364 lap=3 v_est=0.666 v_target=0.400 ff=0.0320 pid=-0.0354 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797273868.314032126] [pid_controller_node]: 🏁 Lap 4 completed | time: 86.311 s
+[pid_controller_node-1] [INFO] [1797273868.903146351] [pid_controller_node]: [THROTTLE LOW] idx=1 lap=4 v_est=0.690 v_target=0.400 ff=0.0320 pid=-0.0383 thr=0.0000 age=0.01
+[pid_controller_node-1] [INFO] [1797273871.603703980] [pid_controller_node]: [THROTTLE LOW] idx=12 lap=4 v_est=0.702 v_target=0.400 ff=0.0320 pid=-0.0396 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797273874.203292101] [pid_controller_node]: [THROTTLE LOW] idx=23 lap=4 v_est=0.631 v_target=0.400 ff=0.0320 pid=-0.0319 thr=0.0001 age=0.09
+[pid_controller_node-1] [INFO] [1797273876.903613536] [pid_controller_node]: [THROTTLE LOW] idx=37 lap=4 v_est=0.672 v_target=0.400 ff=0.0320 pid=-0.0361 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797273879.604013888] [pid_controller_node]: [THROTTLE LOW] idx=49 lap=4 v_est=0.695 v_target=0.400 ff=0.0320 pid=-0.0385 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797273882.403454152] [pid_controller_node]: [THROTTLE LOW] idx=61 lap=4 v_est=0.699 v_target=0.400 ff=0.0320 pid=-0.0388 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797273885.102948954] [pid_controller_node]: [THROTTLE LOW] idx=74 lap=4 v_est=0.712 v_target=0.400 ff=0.0320 pid=-0.0404 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797273888.003273854] [pid_controller_node]: [THROTTLE LOW] idx=88 lap=4 v_est=0.718 v_target=0.400 ff=0.0320 pid=-0.0413 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797273890.803086754] [pid_controller_node]: [THROTTLE LOW] idx=100 lap=4 v_est=0.713 v_target=0.400 ff=0.0320 pid=-0.0406 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797273893.403506712] [pid_controller_node]: [THROTTLE LOW] idx=112 lap=4 v_est=0.635 v_target=0.400 ff=0.0320 pid=-0.0325 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797273896.309089390] [pid_controller_node]: [THROTTLE LOW] idx=124 lap=4 v_est=0.679 v_target=0.400 ff=0.0320 pid=-0.0370 thr=0.0000 age=0.10
+[pid_controller_node-1] [INFO] [1797273899.004038838] [pid_controller_node]: [THROTTLE LOW] idx=136 lap=4 v_est=0.670 v_target=0.400 ff=0.0320 pid=-0.0359 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797273901.905112883] [pid_controller_node]: [THROTTLE LOW] idx=148 lap=4 v_est=0.656 v_target=0.400 ff=0.0320 pid=-0.0345 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797273904.703280283] [pid_controller_node]: [THROTTLE LOW] idx=158 lap=4 v_est=0.674 v_target=0.400 ff=0.0320 pid=-0.0364 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797273907.310161718] [pid_controller_node]: [THROTTLE LOW] idx=169 lap=4 v_est=0.625 v_target=0.400 ff=0.0320 pid=-0.0312 thr=0.0008 age=0.03
+[pid_controller_node-1] [INFO] [1797273910.103722898] [pid_controller_node]: [THROTTLE LOW] idx=182 lap=4 v_est=0.665 v_target=0.400 ff=0.0320 pid=-0.0355 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797273912.903481277] [pid_controller_node]: [THROTTLE LOW] idx=194 lap=4 v_est=0.693 v_target=0.400 ff=0.0320 pid=-0.0383 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797273915.802921847] [pid_controller_node]: [THROTTLE LOW] idx=209 lap=4 v_est=0.705 v_target=0.400 ff=0.0320 pid=-0.0395 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797273918.603570460] [pid_controller_node]: [THROTTLE LOW] idx=219 lap=4 v_est=0.674 v_target=0.400 ff=0.0320 pid=-0.0362 thr=0.0000 age=0.05
+[pid_controller_node-1] [INFO] [1797273921.203465119] [pid_controller_node]: [S CURVE] idx=230 lap=4 v=0.430 cte=0.083 heading=-1.1 steer_raw=-0.088 steer=-0.088 lookahead=1.300 rate=2.00 age=0.090
+[pid_controller_node-1] [INFO] [1797273921.603926752] [pid_controller_node]: [THROTTLE LOW] idx=234 lap=4 v_est=0.712 v_target=0.400 ff=0.0320 pid=-0.0401 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797273921.803050073] [pid_controller_node]: [S CURVE] idx=236 lap=4 v=0.712 cte=0.051 heading=4.6 steer_raw=0.037 steer=0.037 lookahead=1.332 rate=2.22 age=0.222
+[pid_controller_node-1] [INFO] [1797273922.310686374] [pid_controller_node]: [S CURVE] idx=236 lap=4 v=0.665 cte=0.049 heading=5.7 steer_raw=0.056 steer=0.056 lookahead=1.332 rate=2.22 age=0.036
+[pid_controller_node-1] [INFO] [1797273922.903095952] [pid_controller_node]: [S CURVE] idx=236 lap=4 v=0.378 cte=0.045 heading=5.5 steer_raw=0.056 steer=0.056 lookahead=1.332 rate=2.22 age=0.167
+[pid_controller_node-1] [INFO] [1797273923.503239254] [pid_controller_node]: [S CURVE] idx=237 lap=4 v=0.135 cte=0.034 heading=4.9 steer_raw=0.054 steer=0.054 lookahead=1.342 rate=2.28 age=0.058
+[pid_controller_node-1] [INFO] [1797273924.003127154] [pid_controller_node]: [S CURVE] idx=242 lap=4 v=0.326 cte=0.004 heading=2.4 steer_raw=0.035 steer=0.035 lookahead=1.397 rate=2.65 age=0.058
+[pid_controller_node-1] [INFO] [1797273924.503335796] [pid_controller_node]: [S CURVE] idx=247 lap=4 v=0.625 cte=-0.007 heading=0.2 steer_raw=0.011 steer=0.011 lookahead=1.441 rate=2.94 age=0.055
+[pid_controller_node-1] [INFO] [1797273924.703396061] [pid_controller_node]: [THROTTLE LOW] idx=248 lap=4 v_est=0.741 v_target=0.400 ff=0.0320 pid=-0.0433 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797273925.003410345] [pid_controller_node]: [S CURVE] idx=249 lap=4 v=0.789 cte=-0.006 heading=-0.4 steer_raw=0.004 steer=0.004 lookahead=1.449 rate=2.99 age=0.094
+[pid_controller_node-1] [INFO] [1797273925.503503441] [pid_controller_node]: [S CURVE] idx=249 lap=4 v=0.638 cte=-0.006 heading=-0.4 steer_raw=0.004 steer=0.004 lookahead=1.449 rate=2.99 age=0.125
+[pid_controller_node-1] [INFO] [1797273926.103349305] [pid_controller_node]: [S CURVE] idx=249 lap=4 v=0.206 cte=-0.007 heading=-0.3 steer_raw=0.004 steer=0.004 lookahead=1.449 rate=2.99 age=0.035
+[pid_controller_node-1] [INFO] [1797273926.703027455] [pid_controller_node]: [S CURVE] idx=251 lap=4 v=0.144 cte=-0.005 heading=-0.4 steer_raw=0.004 steer=0.004 lookahead=1.450 rate=3.00 age=0.172
+[pid_controller_node-1] [INFO] [1797273927.202955037] [pid_controller_node]: [S CURVE] idx=256 lap=4 v=0.352 cte=-0.002 heading=-0.3 steer_raw=0.057 steer=0.057 lookahead=1.450 rate=3.00 age=0.212
+[pid_controller_node-1] [INFO] [1797273927.503142735] [pid_controller_node]: [THROTTLE LOW] idx=260 lap=4 v_est=0.659 v_target=0.400 ff=0.0320 pid=-0.0344 thr=0.0000 age=0.04
+[pid_controller_node-1] [INFO] [1797273927.703110199] [pid_controller_node]: [S CURVE] idx=261 lap=4 v=0.766 cte=0.001 heading=-1.0 steer_raw=0.282 steer=0.282 lookahead=1.450 rate=3.00 age=0.009
+[pid_controller_node-1] [INFO] [1797273928.203243999] [pid_controller_node]: [S CURVE] idx=262 lap=4 v=0.722 cte=0.003 heading=-2.0 steer_raw=0.288 steer=0.288 lookahead=1.450 rate=3.00 age=0.015
+[pid_controller_node-1] [INFO] [1797273928.803676812] [pid_controller_node]: [S CURVE] idx=262 lap=4 v=0.448 cte=0.005 heading=-3.4 steer_raw=0.288 steer=0.288 lookahead=1.450 rate=3.00 age=0.145
+[pid_controller_node-1] [INFO] [1797273929.307563953] [pid_controller_node]: [S CURVE] idx=262 lap=4 v=0.178 cte=0.004 heading=-2.9 steer_raw=0.288 steer=0.288 lookahead=1.450 rate=3.00 age=0.179
+[pid_controller_node-1] [INFO] [1797273929.903519960] [pid_controller_node]: [S CURVE] idx=267 lap=4 v=0.253 cte=0.078 heading=-14.8 steer_raw=0.174 steer=0.174 lookahead=1.450 rate=3.00 age=0.091
+[pid_controller_node-1] [INFO] [1797273930.503612321] [pid_controller_node]: [S CURVE] idx=274 lap=4 v=0.542 cte=0.080 heading=32.0 steer_raw=-0.139 steer=-0.139 lookahead=1.424 rate=2.82 age=0.218
+[pid_controller_node-1] [INFO] [1797273930.603406601] [pid_controller_node]: [THROTTLE LOW] idx=275 lap=4 v_est=0.689 v_target=0.400 ff=0.0320 pid=-0.0376 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797273931.103454010] [pid_controller_node]: [S CURVE] idx=277 lap=4 v=0.782 cte=-0.082 heading=12.1 steer_raw=-0.314 steer=-0.314 lookahead=1.382 rate=2.55 age=0.140
+[pid_controller_node-1] [INFO] [1797273931.703207570] [pid_controller_node]: [S CURVE] idx=276 lap=4 v=0.425 cte=-0.048 heading=18.6 steer_raw=-0.296 steer=-0.296 lookahead=1.397 rate=2.65 age=0.056
+[pid_controller_node-1] [INFO] [1797273932.309879299] [pid_controller_node]: [S CURVE] idx=276 lap=4 v=0.166 cte=-0.059 heading=19.6 steer_raw=-0.296 steer=-0.296 lookahead=1.397 rate=2.65 age=0.211
+[pid_controller_node-1] [INFO] [1797273932.903049779] [pid_controller_node]: [S CURVE] idx=282 lap=4 v=0.261 cte=-0.123 heading=-14.9 steer_raw=-0.472 steer=-0.472 lookahead=1.316 rate=2.10 age=0.153
+[pid_controller_node-1] [INFO] [1797273933.503359222] [pid_controller_node]: [THROTTLE LOW] idx=288 lap=4 v_est=0.703 v_target=0.400 ff=0.0320 pid=-0.0391 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797273936.403849028] [pid_controller_node]: [THROTTLE LOW] idx=299 lap=4 v_est=0.705 v_target=0.400 ff=0.0320 pid=-0.0397 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797273939.203173069] [pid_controller_node]: [THROTTLE LOW] idx=312 lap=4 v_est=0.704 v_target=0.400 ff=0.0320 pid=-0.0394 thr=0.0000 age=0.00
+[pid_controller_node-1] [INFO] [1797273942.102901761] [pid_controller_node]: [THROTTLE LOW] idx=325 lap=4 v_est=0.641 v_target=0.400 ff=0.0320 pid=-0.0324 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797273945.103599554] [pid_controller_node]: [THROTTLE LOW] idx=338 lap=4 v_est=0.715 v_target=0.400 ff=0.0320 pid=-0.0406 thr=0.0000 age=0.00
+[pid_controller_node-1] [INFO] [1797273948.103273933] [pid_controller_node]: [THROTTLE LOW] idx=351 lap=4 v_est=0.720 v_target=0.400 ff=0.0320 pid=-0.0412 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797273950.802897000] [pid_controller_node]: [THROTTLE LOW] idx=362 lap=4 v_est=0.687 v_target=0.400 ff=0.0320 pid=-0.0374 thr=0.0000 age=0.04
+[pid_controller_node-1] [INFO] [1797273953.203641909] [pid_controller_node]: 🏁 Lap 5 completed | time: 84.890 s
+[pid_controller_node-1] [INFO] [1797273953.603521706] [pid_controller_node]: [THROTTLE LOW] idx=0 lap=5 v_est=0.696 v_target=0.400 ff=0.0320 pid=-0.0386 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797273956.503014706] [pid_controller_node]: [THROTTLE LOW] idx=12 lap=5 v_est=0.735 v_target=0.400 ff=0.0320 pid=-0.0428 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797273959.402894799] [pid_controller_node]: [THROTTLE LOW] idx=25 lap=5 v_est=0.741 v_target=0.400 ff=0.0320 pid=-0.0433 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797273962.203120397] [pid_controller_node]: [THROTTLE LOW] idx=39 lap=5 v_est=0.698 v_target=0.400 ff=0.0320 pid=-0.0391 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797273965.003052708] [pid_controller_node]: [THROTTLE LOW] idx=51 lap=5 v_est=0.700 v_target=0.400 ff=0.0320 pid=-0.0393 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797273967.803137284] [pid_controller_node]: [THROTTLE LOW] idx=64 lap=5 v_est=0.731 v_target=0.400 ff=0.0320 pid=-0.0421 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797273970.603488392] [pid_controller_node]: [THROTTLE LOW] idx=78 lap=5 v_est=0.696 v_target=0.400 ff=0.0320 pid=-0.0385 thr=0.0000 age=0.01
+[pid_controller_node-1] [INFO] [1797273973.403047828] [pid_controller_node]: [THROTTLE LOW] idx=91 lap=5 v_est=0.681 v_target=0.400 ff=0.0320 pid=-0.0364 thr=0.0000 age=0.05
+[pid_controller_node-1] [INFO] [1797273976.403001718] [pid_controller_node]: [THROTTLE LOW] idx=104 lap=5 v_est=0.681 v_target=0.400 ff=0.0320 pid=-0.0373 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797273979.204078636] [pid_controller_node]: [THROTTLE LOW] idx=116 lap=5 v_est=0.664 v_target=0.400 ff=0.0320 pid=-0.0355 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797273982.003422159] [pid_controller_node]: [THROTTLE LOW] idx=129 lap=5 v_est=0.700 v_target=0.400 ff=0.0320 pid=-0.0386 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797273984.902889241] [pid_controller_node]: [THROTTLE LOW] idx=140 lap=5 v_est=0.676 v_target=0.400 ff=0.0320 pid=-0.0363 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797273987.903803901] [pid_controller_node]: [THROTTLE LOW] idx=153 lap=5 v_est=0.631 v_target=0.400 ff=0.0320 pid=-0.0313 thr=0.0007 age=0.06
+[pid_controller_node-1] [INFO] [1797273990.903235429] [pid_controller_node]: [THROTTLE LOW] idx=165 lap=5 v_est=0.714 v_target=0.400 ff=0.0320 pid=-0.0406 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797273993.703097720] [pid_controller_node]: [THROTTLE LOW] idx=177 lap=5 v_est=0.709 v_target=0.400 ff=0.0320 pid=-0.0403 thr=0.0000 age=0.05
+[pid_controller_node-1] [INFO] [1797273996.404040645] [pid_controller_node]: [THROTTLE LOW] idx=188 lap=5 v_est=0.706 v_target=0.400 ff=0.0320 pid=-0.0395 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797273999.202985498] [pid_controller_node]: [THROTTLE LOW] idx=201 lap=5 v_est=0.649 v_target=0.400 ff=0.0320 pid=-0.0333 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797274002.103000472] [pid_controller_node]: [THROTTLE LOW] idx=214 lap=5 v_est=0.648 v_target=0.400 ff=0.0320 pid=-0.0330 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797274005.308097071] [pid_controller_node]: [THROTTLE LOW] idx=229 lap=5 v_est=0.697 v_target=0.400 ff=0.0320 pid=-0.0387 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797274005.402933366] [pid_controller_node]: [S CURVE] idx=230 lap=5 v=0.697 cte=0.041 heading=-1.8 steer_raw=-0.065 steer=-0.065 lookahead=1.300 rate=2.00 age=0.168
+[pid_controller_node-1] [INFO] [1797274006.003447814] [pid_controller_node]: [S CURVE] idx=230 lap=5 v=0.670 cte=0.039 heading=0.1 steer_raw=-0.034 steer=-0.034 lookahead=1.300 rate=2.00 age=0.028
+[pid_controller_node-1] [INFO] [1797274006.602975961] [pid_controller_node]: [S CURVE] idx=231 lap=5 v=0.396 cte=0.039 heading=0.2 steer_raw=-0.029 steer=-0.029 lookahead=1.301 rate=2.01 age=0.156
+[pid_controller_node-1] [INFO] [1797274007.103256731] [pid_controller_node]: [S CURVE] idx=231 lap=5 v=0.157 cte=0.039 heading=0.2 steer_raw=-0.030 steer=-0.030 lookahead=1.301 rate=2.01 age=0.152
+[pid_controller_node-1] [INFO] [1797274007.703677368] [pid_controller_node]: [S CURVE] idx=234 lap=5 v=0.187 cte=0.036 heading=0.7 steer_raw=-0.017 steer=-0.017 lookahead=1.316 rate=2.10 age=0.281
+[pid_controller_node-1] [INFO] [1797274008.202985577] [pid_controller_node]: [THROTTLE LOW] idx=242 lap=5 v_est=0.721 v_target=0.400 ff=0.0320 pid=-0.0407 thr=0.0000 age=0.01
+[pid_controller_node-1] [INFO] [1797274008.308930784] [pid_controller_node]: [S CURVE] idx=242 lap=5 v=0.721 cte=0.012 heading=1.9 steer_raw=0.022 steer=0.022 lookahead=1.397 rate=2.65 age=0.113
+[pid_controller_node-1] [INFO] [1797274008.903952738] [pid_controller_node]: [S CURVE] idx=245 lap=5 v=0.818 cte=0.002 heading=1.5 steer_raw=0.024 steer=0.024 lookahead=1.427 rate=2.84 age=0.223
+[pid_controller_node-1] [INFO] [1797274009.503212515] [pid_controller_node]: [S CURVE] idx=244 lap=5 v=0.449 cte=0.006 heading=1.9 steer_raw=0.026 steer=0.026 lookahead=1.418 rate=2.78 age=0.073
+[pid_controller_node-1] [INFO] [1797274010.003185838] [pid_controller_node]: [S CURVE] idx=244 lap=5 v=0.177 cte=0.006 heading=1.9 steer_raw=0.025 steer=0.025 lookahead=1.418 rate=2.78 age=0.097
+[pid_controller_node-1] [INFO] [1797274010.503897098] [pid_controller_node]: [S CURVE] idx=246 lap=5 v=0.156 cte=-0.001 heading=1.3 steer_raw=0.023 steer=0.023 lookahead=1.434 rate=2.90 age=0.131
+[pid_controller_node-1] [INFO] [1797274011.102943370] [pid_controller_node]: [S CURVE] idx=252 lap=5 v=0.408 cte=-0.007 heading=0.1 steer_raw=0.012 steer=0.012 lookahead=1.450 rate=3.00 age=0.220
+[pid_controller_node-1] [INFO] [1797274011.403600218] [pid_controller_node]: [THROTTLE LOW] idx=255 lap=5 v_est=0.696 v_target=0.400 ff=0.0320 pid=-0.0383 thr=0.0000 age=0.04
+[pid_controller_node-1] [INFO] [1797274011.703029472] [pid_controller_node]: [S CURVE] idx=257 lap=5 v=0.775 cte=-0.004 heading=-0.7 steer_raw=0.091 steer=0.091 lookahead=1.450 rate=3.00 age=0.106
+[pid_controller_node-1] [INFO] [1797274012.309469116] [pid_controller_node]: [S CURVE] idx=258 lap=5 v=0.683 cte=-0.002 heading=-1.6 steer_raw=0.127 steer=0.127 lookahead=1.450 rate=3.00 age=0.245
+[pid_controller_node-1] [INFO] [1797274012.903978176] [pid_controller_node]: [S CURVE] idx=257 lap=5 v=0.220 cte=-0.005 heading=-0.4 steer_raw=0.091 steer=0.091 lookahead=1.450 rate=3.00 age=0.040
+[pid_controller_node-1] [INFO] [1797274013.503138008] [pid_controller_node]: [S CURVE] idx=259 lap=5 v=0.134 cte=-0.000 heading=-1.9 steer_raw=0.164 steer=0.164 lookahead=1.450 rate=3.00 age=0.124
+[pid_controller_node-1] [INFO] [1797274014.003119266] [pid_controller_node]: [S CURVE] idx=264 lap=5 v=0.376 cte=0.034 heading=-6.9 steer_raw=0.244 steer=0.244 lookahead=1.450 rate=3.00 age=0.146
+[pid_controller_node-1] [INFO] [1797274014.403017994] [pid_controller_node]: [THROTTLE LOW] idx=269 lap=5 v_est=0.642 v_target=0.400 ff=0.0320 pid=-0.0325 thr=0.0000 age=0.05
+[pid_controller_node-1] [INFO] [1797274014.602918479] [pid_controller_node]: [S CURVE] idx=271 lap=5 v=0.779 cte=0.112 heading=10.0 steer_raw=0.024 steer=0.024 lookahead=1.448 rate=2.99 age=0.017
+[pid_controller_node-1] [INFO] [1797274015.203039031] [pid_controller_node]: [S CURVE] idx=273 lap=5 v=0.782 cte=0.059 heading=26.2 steer_raw=-0.046 steer=-0.046 lookahead=1.434 rate=2.90 age=0.145
+[pid_controller_node-1] [INFO] [1797274015.703507916] [pid_controller_node]: [S CURVE] idx=273 lap=5 v=0.512 cte=0.076 heading=25.9 steer_raw=-0.048 steer=-0.048 lookahead=1.434 rate=2.90 age=0.150
+[pid_controller_node-1] [INFO] [1797274016.308392853] [pid_controller_node]: [S CURVE] idx=273 lap=5 v=0.211 cte=0.087 heading=25.9 steer_raw=-0.047 steer=-0.047 lookahead=1.434 rate=2.90 age=0.226
+[pid_controller_node-1] [INFO] [1797274016.903064899] [pid_controller_node]: [S CURVE] idx=276 lap=5 v=0.203 cte=-0.121 heading=26.6 steer_raw=-0.133 steer=-0.133 lookahead=1.397 rate=2.65 age=0.117
+[pid_controller_node-1] [INFO] [1797274017.403480819] [pid_controller_node]: [S CURVE] idx=283 lap=5 v=0.585 cte=-0.183 heading=-16.1 steer_raw=-0.547 steer=-0.547 lookahead=1.307 rate=2.05 age=0.111
+[pid_controller_node-1] [INFO] [1797274017.603407891] [pid_controller_node]: [THROTTLE LOW] idx=285 lap=5 v_est=0.701 v_target=0.400 ff=0.0320 pid=-0.0389 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797274020.803046814] [pid_controller_node]: [THROTTLE LOW] idx=298 lap=5 v_est=0.651 v_target=0.400 ff=0.0320 pid=-0.0335 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797274023.903380971] [pid_controller_node]: [THROTTLE LOW] idx=312 lap=5 v_est=0.709 v_target=0.400 ff=0.0320 pid=-0.0399 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797274026.903420507] [pid_controller_node]: [THROTTLE LOW] idx=325 lap=5 v_est=0.757 v_target=0.400 ff=0.0320 pid=-0.0448 thr=0.0000 age=0.05
+[pid_controller_node-1] [INFO] [1797274030.003620958] [pid_controller_node]: [THROTTLE LOW] idx=338 lap=5 v_est=0.710 v_target=0.400 ff=0.0320 pid=-0.0401 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797274033.103092475] [pid_controller_node]: [THROTTLE LOW] idx=351 lap=5 v_est=0.712 v_target=0.400 ff=0.0320 pid=-0.0404 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797274035.902985970] [pid_controller_node]: [THROTTLE LOW] idx=363 lap=5 v_est=0.661 v_target=0.400 ff=0.0320 pid=-0.0346 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797274038.312425804] [pid_controller_node]: 🏁 Lap 6 completed | time: 85.109 s
+[pid_controller_node-1] [INFO] [1797274038.803328765] [pid_controller_node]: [THROTTLE LOW] idx=2 lap=6 v_est=0.685 v_target=0.400 ff=0.0320 pid=-0.0370 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797274041.602852258] [pid_controller_node]: [THROTTLE LOW] idx=13 lap=6 v_est=0.649 v_target=0.400 ff=0.0320 pid=-0.0336 thr=0.0000 age=0.00
+[pid_controller_node-1] [INFO] [1797274044.603473912] [pid_controller_node]: [THROTTLE LOW] idx=27 lap=6 v_est=0.693 v_target=0.400 ff=0.0320 pid=-0.0382 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797274047.503437896] [pid_controller_node]: [THROTTLE LOW] idx=41 lap=6 v_est=0.724 v_target=0.400 ff=0.0320 pid=-0.0413 thr=0.0000 age=0.00
+[pid_controller_node-1] [INFO] [1797274050.602952062] [pid_controller_node]: [THROTTLE LOW] idx=55 lap=6 v_est=0.727 v_target=0.400 ff=0.0320 pid=-0.0420 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797274053.403766109] [pid_controller_node]: [THROTTLE LOW] idx=69 lap=6 v_est=0.669 v_target=0.400 ff=0.0320 pid=-0.0357 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797274056.403156500] [pid_controller_node]: [THROTTLE LOW] idx=83 lap=6 v_est=0.684 v_target=0.400 ff=0.0320 pid=-0.0369 thr=0.0000 age=0.01
+[pid_controller_node-1] [INFO] [1797274059.604070340] [pid_controller_node]: [THROTTLE LOW] idx=98 lap=6 v_est=0.721 v_target=0.400 ff=0.0320 pid=-0.0411 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797274062.702875575] [pid_controller_node]: [THROTTLE LOW] idx=112 lap=6 v_est=0.699 v_target=0.400 ff=0.0320 pid=-0.0388 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797274065.603434043] [pid_controller_node]: [THROTTLE LOW] idx=124 lap=6 v_est=0.633 v_target=0.400 ff=0.0320 pid=-0.0321 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797274068.803514209] [pid_controller_node]: [THROTTLE LOW] idx=139 lap=6 v_est=0.694 v_target=0.400 ff=0.0320 pid=-0.0383 thr=0.0000 age=0.10
+[pid_controller_node-1] [INFO] [1797274071.803227012] [pid_controller_node]: [THROTTLE LOW] idx=150 lap=6 v_est=0.635 v_target=0.400 ff=0.0320 pid=-0.0317 thr=0.0003 age=0.03
+[pid_controller_node-1] [INFO] [1797274074.803294419] [pid_controller_node]: [THROTTLE LOW] idx=161 lap=6 v_est=0.653 v_target=0.400 ff=0.0320 pid=-0.0338 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797274078.003794572] [pid_controller_node]: [THROTTLE LOW] idx=177 lap=6 v_est=0.719 v_target=0.400 ff=0.0320 pid=-0.0413 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797274081.003778776] [pid_controller_node]: [THROTTLE LOW] idx=190 lap=6 v_est=0.681 v_target=0.400 ff=0.0320 pid=-0.0367 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797274084.103957869] [pid_controller_node]: [THROTTLE LOW] idx=205 lap=6 v_est=0.770 v_target=0.400 ff=0.0320 pid=-0.0464 thr=0.0000 age=0.01
+[pid_controller_node-1] [INFO] [1797274087.103704757] [pid_controller_node]: [THROTTLE LOW] idx=218 lap=6 v_est=0.729 v_target=0.400 ff=0.0320 pid=-0.0419 thr=0.0000 age=0.01
+[pid_controller_node-1] [INFO] [1797274089.905655955] [pid_controller_node]: [S CURVE] idx=230 lap=6 v=0.553 cte=0.069 heading=-1.3 steer_raw=-0.075 steer=-0.075 lookahead=1.300 rate=2.00 age=0.090
+[pid_controller_node-1] [INFO] [1797274090.103029481] [pid_controller_node]: [THROTTLE LOW] idx=232 lap=6 v_est=0.678 v_target=0.400 ff=0.0320 pid=-0.0361 thr=0.0000 age=0.00
+[pid_controller_node-1] [INFO] [1797274090.502882956] [pid_controller_node]: [S CURVE] idx=235 lap=6 v=0.779 cte=0.038 heading=4.7 steer_raw=0.047 steer=0.047 lookahead=1.323 rate=2.16 age=0.167
+[pid_controller_node-1] [INFO] [1797274091.003389783] [pid_controller_node]: [S CURVE] idx=235 lap=6 v=0.681 cte=0.037 heading=5.3 steer_raw=0.056 steer=0.056 lookahead=1.323 rate=2.16 age=0.115
+[pid_controller_node-1] [INFO] [1797274091.603206357] [pid_controller_node]: [S CURVE] idx=235 lap=6 v=0.339 cte=0.038 heading=5.4 steer_raw=0.057 steer=0.057 lookahead=1.323 rate=2.16 age=0.205
+[pid_controller_node-1] [INFO] [1797274092.103425895] [pid_controller_node]: [S CURVE] idx=235 lap=6 v=0.111 cte=0.038 heading=5.4 steer_raw=0.057 steer=0.057 lookahead=1.323 rate=2.16 age=0.232
+[pid_controller_node-1] [INFO] [1797274092.702784975] [pid_controller_node]: [S CURVE] idx=241 lap=6 v=0.367 cte=-0.003 heading=1.8 steer_raw=0.030 steer=0.030 lookahead=1.386 rate=2.57 age=0.060
+[pid_controller_node-1] [INFO] [1797274093.203414131] [pid_controller_node]: [S CURVE] idx=246 lap=6 v=0.707 cte=-0.008 heading=-0.2 steer_raw=0.005 steer=0.005 lookahead=1.434 rate=2.90 age=0.071
+[pid_controller_node-1] [INFO] [1797274093.203955579] [pid_controller_node]: [THROTTLE LOW] idx=246 lap=6 v_est=0.707 v_target=0.400 ff=0.0320 pid=-0.0392 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797274093.704544360] [pid_controller_node]: [S CURVE] idx=248 lap=6 v=0.799 cte=-0.006 heading=-0.6 steer_raw=-0.000 steer=-0.000 lookahead=1.446 rate=2.97 age=0.108
+[pid_controller_node-1] [INFO] [1797274094.309589389] [pid_controller_node]: [S CURVE] idx=248 lap=6 v=0.497 cte=-0.006 heading=-0.6 steer_raw=-0.000 steer=-0.000 lookahead=1.446 rate=2.97 age=0.165
+[pid_controller_node-1] [INFO] [1797274094.902857996] [pid_controller_node]: [S CURVE] idx=248 lap=6 v=0.140 cte=-0.006 heading=-0.6 steer_raw=-0.000 steer=-0.000 lookahead=1.446 rate=2.97 age=0.031
+[pid_controller_node-1] [INFO] [1797274095.402956264] [pid_controller_node]: [S CURVE] idx=251 lap=6 v=0.227 cte=-0.003 heading=-0.5 steer_raw=0.000 steer=0.000 lookahead=1.450 rate=3.00 age=0.032
+[pid_controller_node-1] [INFO] [1797274095.904309996] [pid_controller_node]: [S CURVE] idx=256 lap=6 v=0.482 cte=0.001 heading=-0.2 steer_raw=0.062 steer=0.062 lookahead=1.450 rate=3.00 age=0.037
+[pid_controller_node-1] [INFO] [1797274096.203060543] [pid_controller_node]: [THROTTLE LOW] idx=259 lap=6 v_est=0.692 v_target=0.400 ff=0.0320 pid=-0.0379 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797274096.502932259] [pid_controller_node]: [S CURVE] idx=261 lap=6 v=0.804 cte=0.003 heading=-2.4 steer_raw=0.273 steer=0.273 lookahead=1.450 rate=3.00 age=0.122
+[pid_controller_node-1] [INFO] [1797274097.003572342] [pid_controller_node]: [S CURVE] idx=262 lap=6 v=0.694 cte=0.003 heading=-1.6 steer_raw=0.286 steer=0.286 lookahead=1.450 rate=3.00 age=0.051
+[pid_controller_node-1] [INFO] [1797274097.603751624] [pid_controller_node]: [S CURVE] idx=262 lap=6 v=0.362 cte=0.003 heading=-2.2 steer_raw=0.285 steer=0.285 lookahead=1.450 rate=3.00 age=0.156
+[pid_controller_node-1] [INFO] [1797274098.205346072] [pid_controller_node]: [S CURVE] idx=263 lap=6 v=0.132 cte=0.011 heading=-5.2 steer_raw=0.272 steer=0.272 lookahead=1.450 rate=3.00 age=0.022
+[pid_controller_node-1] [INFO] [1797274098.802888109] [pid_controller_node]: [S CURVE] idx=269 lap=6 v=0.407 cte=0.128 heading=-5.5 steer_raw=0.052 steer=0.052 lookahead=1.450 rate=3.00 age=0.063
+[pid_controller_node-1] [INFO] [1797274099.308171970] [pid_controller_node]: [S CURVE] idx=275 lap=6 v=0.746 cte=0.028 heading=26.0 steer_raw=-0.264 steer=-0.264 lookahead=1.411 rate=2.74 age=0.057
+[pid_controller_node-1] [INFO] [1797274099.308428465] [pid_controller_node]: [THROTTLE LOW] idx=275 lap=6 v_est=0.746 v_target=0.400 ff=0.0320 pid=-0.0437 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797274099.903390089] [pid_controller_node]: [S CURVE] idx=277 lap=6 v=0.772 cte=-0.066 heading=10.9 steer_raw=-0.337 steer=-0.337 lookahead=1.382 rate=2.55 age=0.144
+[pid_controller_node-1] [INFO] [1797274100.403426359] [pid_controller_node]: [S CURVE] idx=276 lap=6 v=0.475 cte=-0.044 heading=18.1 steer_raw=-0.322 steer=-0.322 lookahead=1.397 rate=2.65 age=0.120
+[pid_controller_node-1] [INFO] [1797274101.003583415] [pid_controller_node]: [S CURVE] idx=276 lap=6 v=0.164 cte=-0.038 heading=17.6 steer_raw=-0.322 steer=-0.322 lookahead=1.397 rate=2.65 age=0.209
+[pid_controller_node-1] [INFO] [1797274101.604198039] [pid_controller_node]: [S CURVE] idx=282 lap=6 v=0.293 cte=-0.097 heading=-14.7 steer_raw=-0.489 steer=-0.489 lookahead=1.316 rate=2.10 age=0.026
+[pid_controller_node-1] [INFO] [1797274102.103734673] [pid_controller_node]: [THROTTLE LOW] idx=287 lap=6 v_est=0.646 v_target=0.400 ff=0.0320 pid=-0.0327 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797274105.309021823] [pid_controller_node]: [THROTTLE LOW] idx=300 lap=6 v_est=0.704 v_target=0.400 ff=0.0320 pid=-0.0391 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797274108.602857142] [pid_controller_node]: [THROTTLE LOW] idx=314 lap=6 v_est=0.740 v_target=0.400 ff=0.0320 pid=-0.0428 thr=0.0000 age=0.05
+[pid_controller_node-1] [INFO] [1797274111.503330061] [pid_controller_node]: [THROTTLE LOW] idx=326 lap=6 v_est=0.683 v_target=0.400 ff=0.0320 pid=-0.0369 thr=0.0000 age=0.04
+[pid_controller_node-1] [INFO] [1797274114.604950771] [pid_controller_node]: [THROTTLE LOW] idx=339 lap=6 v_est=0.713 v_target=0.400 ff=0.0320 pid=-0.0401 thr=0.0000 age=0.05
+[pid_controller_node-1] [INFO] [1797274117.903256183] [pid_controller_node]: [THROTTLE LOW] idx=355 lap=6 v_est=0.750 v_target=0.400 ff=0.0320 pid=-0.0440 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797274120.903903599] [pid_controller_node]: [THROTTLE LOW] idx=366 lap=6 v_est=0.714 v_target=0.400 ff=0.0320 pid=-0.0404 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797274122.903015446] [pid_controller_node]: 🏁 Lap 7 completed | time: 84.591 s  ⭐ best time
+[pid_controller_node-1] [INFO] [1797274123.903209733] [pid_controller_node]: [THROTTLE LOW] idx=5 lap=7 v_est=0.674 v_target=0.400 ff=0.0320 pid=-0.0363 thr=0.0000 age=0.10
+[pid_controller_node-1] [INFO] [1797274126.903574212] [pid_controller_node]: [THROTTLE LOW] idx=17 lap=7 v_est=0.701 v_target=0.400 ff=0.0320 pid=-0.0389 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797274130.103875528] [pid_controller_node]: [THROTTLE LOW] idx=33 lap=7 v_est=0.720 v_target=0.400 ff=0.0320 pid=-0.0404 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797274133.309032029] [pid_controller_node]: [THROTTLE LOW] idx=50 lap=7 v_est=0.769 v_target=0.400 ff=0.0320 pid=-0.0459 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797274136.311767053] [pid_controller_node]: [THROTTLE LOW] idx=63 lap=7 v_est=0.743 v_target=0.400 ff=0.0320 pid=-0.0432 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797274139.404166295] [pid_controller_node]: [THROTTLE LOW] idx=78 lap=7 v_est=0.640 v_target=0.400 ff=0.0320 pid=-0.0322 thr=0.0000 age=0.04
+[pid_controller_node-1] [INFO] [1797274142.503908772] [pid_controller_node]: [THROTTLE LOW] idx=92 lap=7 v_est=0.664 v_target=0.400 ff=0.0320 pid=-0.0343 thr=0.0000 age=0.05
+[pid_controller_node-1] [INFO] [1797274145.703131843] [pid_controller_node]: [THROTTLE LOW] idx=108 lap=7 v_est=0.670 v_target=0.400 ff=0.0320 pid=-0.0352 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797274148.802871984] [pid_controller_node]: [THROTTLE LOW] idx=121 lap=7 v_est=0.745 v_target=0.400 ff=0.0320 pid=-0.0435 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797274151.904046492] [pid_controller_node]: [THROTTLE LOW] idx=135 lap=7 v_est=0.654 v_target=0.400 ff=0.0320 pid=-0.0336 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797274155.103132251] [pid_controller_node]: [THROTTLE LOW] idx=147 lap=7 v_est=0.720 v_target=0.400 ff=0.0320 pid=-0.0408 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797274158.102967975] [pid_controller_node]: [THROTTLE LOW] idx=158 lap=7 v_est=0.693 v_target=0.400 ff=0.0320 pid=-0.0382 thr=0.0000 age=0.01
+[pid_controller_node-1] [INFO] [1797274161.103421802] [pid_controller_node]: [THROTTLE LOW] idx=171 lap=7 v_est=0.680 v_target=0.400 ff=0.0320 pid=-0.0367 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797274164.103826720] [pid_controller_node]: [THROTTLE LOW] idx=185 lap=7 v_est=0.652 v_target=0.400 ff=0.0320 pid=-0.0337 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797274167.103797511] [pid_controller_node]: [THROTTLE LOW] idx=199 lap=7 v_est=0.677 v_target=0.400 ff=0.0320 pid=-0.0362 thr=0.0000 age=0.01
+[pid_controller_node-1] [INFO] [1797274170.402931667] [pid_controller_node]: [THROTTLE LOW] idx=215 lap=7 v_est=0.668 v_target=0.400 ff=0.0320 pid=-0.0350 thr=0.0000 age=0.04
+[pid_controller_node-1] [INFO] [1797274173.803225487] [pid_controller_node]: [S CURVE] idx=231 lap=7 v=0.714 cte=0.046 heading=4.5 steer_raw=0.035 steer=0.035 lookahead=1.301 rate=2.01 age=0.013
+[pid_controller_node-1] [INFO] [1797274173.803551439] [pid_controller_node]: [THROTTLE LOW] idx=231 lap=7 v_est=0.714 v_target=0.400 ff=0.0320 pid=-0.0402 thr=0.0000 age=0.01
+[pid_controller_node-1] [INFO] [1797274174.308402409] [pid_controller_node]: [S CURVE] idx=235 lap=7 v=0.817 cte=0.008 heading=5.6 steer_raw=0.081 steer=0.081 lookahead=1.323 rate=2.16 age=0.204
+[pid_controller_node-1] [INFO] [1797274174.902894358] [pid_controller_node]: [S CURVE] idx=236 lap=7 v=0.696 cte=-0.003 heading=5.8 steer_raw=0.090 steer=0.090 lookahead=1.332 rate=2.22 age=0.262
+[pid_controller_node-1] [INFO] [1797274175.403247615] [pid_controller_node]: [S CURVE] idx=235 lap=7 v=0.359 cte=0.011 heading=6.9 steer_raw=0.097 steer=0.097 lookahead=1.323 rate=2.16 age=0.159
+[pid_controller_node-1] [INFO] [1797274175.903454667] [pid_controller_node]: [S CURVE] idx=235 lap=7 v=0.117 cte=0.011 heading=7.0 steer_raw=0.097 steer=0.097 lookahead=1.323 rate=2.16 age=0.116
+[pid_controller_node-1] [INFO] [1797274176.403285042] [pid_controller_node]: [S CURVE] idx=239 lap=7 v=0.250 cte=-0.027 heading=2.7 steer_raw=0.058 steer=0.058 lookahead=1.364 rate=2.43 age=0.009
+[pid_controller_node-1] [INFO] [1797274177.003093951] [pid_controller_node]: [S CURVE] idx=243 lap=7 v=0.409 cte=-0.034 heading=-0.2 steer_raw=0.017 steer=0.017 lookahead=1.408 rate=2.72 age=0.331
+[pid_controller_node-1] [INFO] [1797274177.310633307] [pid_controller_node]: [THROTTLE LOW] idx=248 lap=7 v_est=0.762 v_target=0.400 ff=0.0320 pid=-0.0452 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797274177.603395322] [pid_controller_node]: [S CURVE] idx=249 lap=7 v=0.847 cte=0.002 heading=-3.8 steer_raw=-0.054 steer=-0.054 lookahead=1.449 rate=2.99 age=0.050
+[pid_controller_node-1] [INFO] [1797274178.103650957] [pid_controller_node]: [S CURVE] idx=249 lap=7 v=0.686 cte=0.002 heading=-3.8 steer_raw=-0.055 steer=-0.055 lookahead=1.449 rate=2.99 age=0.024
+[pid_controller_node-1] [INFO] [1797274178.603949220] [pid_controller_node]: [S CURVE] idx=250 lap=7 v=0.488 cte=0.008 heading=-3.4 steer_raw=-0.047 steer=-0.047 lookahead=1.450 rate=3.00 age=0.207
+[pid_controller_node-1] [INFO] [1797274179.202935494] [pid_controller_node]: [S CURVE] idx=249 lap=7 v=0.129 cte=0.003 heading=-3.8 steer_raw=-0.055 steer=-0.055 lookahead=1.449 rate=2.99 age=0.129
+[pid_controller_node-1] [INFO] [1797274179.703341514] [pid_controller_node]: [S CURVE] idx=252 lap=7 v=0.177 cte=0.020 heading=-2.4 steer_raw=-0.041 steer=-0.041 lookahead=1.450 rate=3.00 age=0.071
+[pid_controller_node-1] [INFO] [1797274180.203485044] [pid_controller_node]: [S CURVE] idx=258 lap=7 v=0.470 cte=0.030 heading=0.4 steer_raw=0.132 steer=0.132 lookahead=1.450 rate=3.00 age=0.027
+[pid_controller_node-1] [INFO] [1797274180.603677997] [pid_controller_node]: [THROTTLE LOW] idx=262 lap=7 v_est=0.687 v_target=0.400 ff=0.0320 pid=-0.0370 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797274180.804076721] [pid_controller_node]: [S CURVE] idx=264 lap=7 v=0.840 cte=0.014 heading=0.6 steer_raw=0.369 steer=0.369 lookahead=1.450 rate=3.00 age=0.056
+[pid_controller_node-1] [INFO] [1797274181.308763724] [pid_controller_node]: [S CURVE] idx=265 lap=7 v=0.814 cte=0.013 heading=-1.1 steer_raw=0.362 steer=0.362 lookahead=1.450 rate=3.00 age=0.041
+[pid_controller_node-1] [INFO] [1797274181.902757573] [pid_controller_node]: [S CURVE] idx=265 lap=7 v=0.456 cte=0.014 heading=-2.1 steer_raw=0.361 steer=0.361 lookahead=1.450 rate=3.00 age=0.127
+[pid_controller_node-1] [INFO] [1797274182.403021760] [pid_controller_node]: [S CURVE] idx=266 lap=7 v=0.270 cte=0.014 heading=-3.1 steer_raw=0.323 steer=0.323 lookahead=1.450 rate=3.00 age=0.277
+[pid_controller_node-1] [INFO] [1797274182.903167483] [pid_controller_node]: [S CURVE] idx=266 lap=7 v=0.100 cte=0.016 heading=-4.0 steer_raw=0.327 steer=0.327 lookahead=1.450 rate=3.00 age=0.206
+[pid_controller_node-1] [INFO] [1797274183.403485713] [pid_controller_node]: [S CURVE] idx=273 lap=7 v=0.369 cte=0.010 heading=24.7 steer_raw=-0.022 steer=-0.022 lookahead=1.434 rate=2.90 age=0.112
+[pid_controller_node-1] [INFO] [1797274183.803450120] [pid_controller_node]: [THROTTLE LOW] idx=277 lap=7 v_est=0.705 v_target=0.400 ff=0.0320 pid=-0.0387 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797274184.003232921] [pid_controller_node]: [S CURVE] idx=279 lap=7 v=0.705 cte=-0.175 heading=-6.9 steer_raw=-0.462 steer=-0.462 lookahead=1.353 rate=2.35 age=0.227
+[pid_controller_node-1] [INFO] [1797274184.603625459] [pid_controller_node]: [S CURVE] idx=281 lap=7 v=0.747 cte=-0.128 heading=-25.2 steer_raw=-0.626 steer=-0.626 lookahead=1.326 rate=2.18 age=0.040
+[pid_controller_node-1] [INFO] [1797274185.203643361] [pid_controller_node]: [S CURVE] idx=281 lap=7 v=0.385 cte=-0.139 heading=-26.6 steer_raw=-0.627 steer=-0.627 lookahead=1.326 rate=2.18 age=0.014
+[pid_controller_node-1] [INFO] [1797274185.803064631] [pid_controller_node]: [S CURVE] idx=281 lap=7 v=0.118 cte=-0.126 heading=-24.9 steer_raw=-0.627 steer=-0.627 lookahead=1.326 rate=2.18 age=0.046
+[pid_controller_node-1] [INFO] [1797274186.308619156] [pid_controller_node]: [S CURVE] idx=283 lap=7 v=0.141 cte=-0.048 heading=-21.8 steer_raw=-0.637 steer=-0.637 lookahead=1.307 rate=2.05 age=0.241
+[pid_controller_node-1] [INFO] [1797274187.203712387] [pid_controller_node]: [THROTTLE LOW] idx=294 lap=7 v_est=0.734 v_target=0.400 ff=0.0320 pid=-0.0417 thr=0.0000 age=0.04
+[pid_controller_node-1] [INFO] [1797274190.104102649] [pid_controller_node]: [THROTTLE LOW] idx=303 lap=7 v_est=0.649 v_target=0.400 ff=0.0320 pid=-0.0331 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797274193.404444056] [pid_controller_node]: [THROTTLE LOW] idx=319 lap=7 v_est=0.638 v_target=0.400 ff=0.0320 pid=-0.0321 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797274196.803033421] [pid_controller_node]: [THROTTLE LOW] idx=331 lap=7 v_est=0.704 v_target=0.400 ff=0.0320 pid=-0.0386 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797274200.202993612] [pid_controller_node]: [THROTTLE LOW] idx=346 lap=7 v_est=0.710 v_target=0.400 ff=0.0320 pid=-0.0401 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797274203.403547485] [pid_controller_node]: [THROTTLE LOW] idx=360 lap=7 v_est=0.629 v_target=0.400 ff=0.0320 pid=-0.0311 thr=0.0009 age=0.10
+[pid_controller_node-1] [INFO] [1797274206.403426480] [pid_controller_node]: 🏁 Lap 8 completed | time: 83.500 s  ⭐ best time
+[pid_controller_node-1] [INFO] [1797274206.703444561] [pid_controller_node]: [THROTTLE LOW] idx=2 lap=8 v_est=0.673 v_target=0.400 ff=0.0320 pid=-0.0356 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797274210.203378815] [pid_controller_node]: [THROTTLE LOW] idx=17 lap=8 v_est=0.763 v_target=0.400 ff=0.0320 pid=-0.0453 thr=0.0000 age=0.10
+[pid_controller_node-1] [INFO] [1797274213.309986918] [pid_controller_node]: [THROTTLE LOW] idx=31 lap=8 v_est=0.739 v_target=0.400 ff=0.0320 pid=-0.0427 thr=0.0000 age=0.10
+[pid_controller_node-1] [INFO] [1797274216.604352933] [pid_controller_node]: [THROTTLE LOW] idx=48 lap=8 v_est=0.746 v_target=0.400 ff=0.0320 pid=-0.0432 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797274220.004194084] [pid_controller_node]: [THROTTLE LOW] idx=64 lap=8 v_est=0.748 v_target=0.400 ff=0.0320 pid=-0.0435 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797274223.103025803] [pid_controller_node]: [THROTTLE LOW] idx=78 lap=8 v_est=0.683 v_target=0.400 ff=0.0320 pid=-0.0365 thr=0.0000 age=0.05
+[pid_controller_node-1] [INFO] [1797274226.402954840] [pid_controller_node]: [THROTTLE LOW] idx=95 lap=8 v_est=0.774 v_target=0.400 ff=0.0320 pid=-0.0465 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797274229.403603422] [pid_controller_node]: [THROTTLE LOW] idx=108 lap=8 v_est=0.637 v_target=0.400 ff=0.0320 pid=-0.0317 thr=0.0003 age=0.02
+[pid_controller_node-1] [INFO] [1797274232.802801367] [pid_controller_node]: [THROTTLE LOW] idx=123 lap=8 v_est=0.709 v_target=0.400 ff=0.0320 pid=-0.0393 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797274236.004264182] [pid_controller_node]: [THROTTLE LOW] idx=138 lap=8 v_est=0.732 v_target=0.400 ff=0.0320 pid=-0.0421 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797274239.503930557] [pid_controller_node]: [THROTTLE LOW] idx=152 lap=8 v_est=0.741 v_target=0.400 ff=0.0320 pid=-0.0427 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797274242.903615695] [pid_controller_node]: [THROTTLE LOW] idx=165 lap=8 v_est=0.793 v_target=0.400 ff=0.0320 pid=-0.0484 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797274246.003052024] [pid_controller_node]: [THROTTLE LOW] idx=178 lap=8 v_est=0.638 v_target=0.400 ff=0.0320 pid=-0.0316 thr=0.0004 age=0.09
+[pid_controller_node-1] [INFO] [1797274249.503643986] [pid_controller_node]: [THROTTLE LOW] idx=193 lap=8 v_est=0.680 v_target=0.400 ff=0.0320 pid=-0.0361 thr=0.0000 age=0.06
+[pid_controller_node-1] [INFO] [1797274253.003510010] [pid_controller_node]: [THROTTLE LOW] idx=211 lap=8 v_est=0.686 v_target=0.400 ff=0.0320 pid=-0.0370 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797274256.403289147] [pid_controller_node]: [THROTTLE LOW] idx=225 lap=8 v_est=0.675 v_target=0.400 ff=0.0320 pid=-0.0356 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797274256.903064025] [pid_controller_node]: [S CURVE] idx=230 lap=8 v=0.837 cte=0.009 heading=2.8 steer_raw=0.034 steer=0.034 lookahead=1.300 rate=2.00 age=0.258
+[pid_controller_node-1] [INFO] [1797274257.403153144] [pid_controller_node]: [S CURVE] idx=231 lap=8 v=0.716 cte=-0.010 heading=7.1 steer_raw=0.118 steer=0.118 lookahead=1.301 rate=2.01 age=0.099
+[pid_controller_node-1] [INFO] [1797274257.903427019] [pid_controller_node]: [S CURVE] idx=232 lap=8 v=0.542 cte=-0.019 heading=6.2 steer_raw=0.108 steer=0.108 lookahead=1.304 rate=2.03 age=0.266
+[pid_controller_node-1] [INFO] [1797274258.403660609] [pid_controller_node]: [S CURVE] idx=230 lap=8 v=0.176 cte=-0.004 heading=7.7 steer_raw=0.128 steer=0.128 lookahead=1.300 rate=2.00 age=0.135
+[pid_controller_node-1] [INFO] [1797274259.003119070] [pid_controller_node]: [S CURVE] idx=231 lap=8 v=0.112 cte=-0.014 heading=6.8 steer_raw=0.119 steer=0.119 lookahead=1.301 rate=2.01 age=0.323
+[pid_controller_node-1] [INFO] [1797274259.603805014] [pid_controller_node]: [S CURVE] idx=238 lap=8 v=0.332 cte=-0.050 heading=0.0 steer_raw=0.030 steer=0.030 lookahead=1.353 rate=2.35 age=0.167
+[pid_controller_node-1] [INFO] [1797274260.104236446] [pid_controller_node]: [S CURVE] idx=244 lap=8 v=0.731 cte=-0.009 heading=-5.8 steer_raw=-0.078 steer=-0.078 lookahead=1.418 rate=2.78 age=0.035
+[pid_controller_node-1] [INFO] [1797274260.105186610] [pid_controller_node]: [THROTTLE LOW] idx=244 lap=8 v_est=0.731 v_target=0.400 ff=0.0320 pid=-0.0413 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797274260.703529578] [pid_controller_node]: [S CURVE] idx=247 lap=8 v=0.837 cte=0.025 heading=-5.9 steer_raw=-0.098 steer=-0.098 lookahead=1.441 rate=2.94 age=0.028
+[pid_controller_node-1] [INFO] [1797274261.307839530] [pid_controller_node]: [S CURVE] idx=248 lap=8 v=0.672 cte=0.038 heading=-4.8 steer_raw=-0.091 steer=-0.091 lookahead=1.446 rate=2.97 age=0.243
+[pid_controller_node-1] [INFO] [1797274261.902893798] [pid_controller_node]: [S CURVE] idx=247 lap=8 v=0.209 cte=0.027 heading=-5.7 steer_raw=-0.098 steer=-0.098 lookahead=1.441 rate=2.94 age=0.204
+[pid_controller_node-1] [INFO] [1797274262.404041461] [pid_controller_node]: [S CURVE] idx=249 lap=8 v=0.130 cte=0.041 heading=-4.3 steer_raw=-0.081 steer=-0.081 lookahead=1.449 rate=2.99 age=0.066
+[pid_controller_node-1] [INFO] [1797274263.004034426] [pid_controller_node]: [S CURVE] idx=254 lap=8 v=0.380 cte=0.058 heading=0.7 steer_raw=-0.010 steer=-0.010 lookahead=1.450 rate=3.00 age=0.120
+[pid_controller_node-1] [INFO] [1797274263.403576511] [pid_controller_node]: [THROTTLE LOW] idx=259 lap=8 v_est=0.657 v_target=0.400 ff=0.0320 pid=-0.0338 thr=0.0000 age=0.15
+[pid_controller_node-1] [INFO] [1797274263.602946960] [pid_controller_node]: [S CURVE] idx=261 lap=8 v=0.842 cte=0.016 heading=4.4 steer_raw=0.340 steer=0.340 lookahead=1.450 rate=3.00 age=0.049
+[pid_controller_node-1] [INFO] [1797274264.103045113] [pid_controller_node]: [S CURVE] idx=265 lap=8 v=0.908 cte=-0.006 heading=-2.3 steer_raw=0.335 steer=0.335 lookahead=1.450 rate=3.00 age=0.243
+[pid_controller_node-1] [INFO] [1797274264.603324692] [pid_controller_node]: [S CURVE] idx=266 lap=8 v=0.796 cte=-0.001 heading=-5.6 steer_raw=0.307 steer=0.307 lookahead=1.450 rate=3.00 age=0.391
+[pid_controller_node-1] [INFO] [1797274265.103308501] [pid_controller_node]: [S CURVE] idx=263 lap=8 v=0.363 cte=-0.005 heading=3.0 steer_raw=0.390 steer=0.390 lookahead=1.450 rate=3.00 age=0.134
+[pid_controller_node-1] [INFO] [1797274265.603497289] [pid_controller_node]: [S CURVE] idx=263 lap=8 v=0.106 cte=-0.004 heading=3.5 steer_raw=0.392 steer=0.392 lookahead=1.450 rate=3.00 age=0.044
+[pid_controller_node-1] [INFO] [1797274266.103684979] [pid_controller_node]: [S CURVE] idx=265 lap=8 v=0.125 cte=-0.006 heading=-2.2 steer_raw=0.338 steer=0.338 lookahead=1.450 rate=3.00 age=0.255
+[pid_controller_node-1] [INFO] [1797274266.703730485] [pid_controller_node]: [S CURVE] idx=273 lap=8 v=0.504 cte=0.007 heading=19.5 steer_raw=-0.129 steer=-0.129 lookahead=1.434 rate=2.90 age=0.200
+[pid_controller_node-1] [INFO] [1797274266.902946062] [pid_controller_node]: [THROTTLE LOW] idx=276 lap=8 v_est=0.739 v_target=0.400 ff=0.0320 pid=-0.0425 thr=0.0000 age=0.00
+[pid_controller_node-1] [INFO] [1797274267.310741540] [pid_controller_node]: [S CURVE] idx=280 lap=8 v=0.903 cte=0.002 heading=-25.2 steer_raw=-0.705 steer=-0.705 lookahead=1.339 rate=2.26 age=0.118
+[pid_controller_node-1] [INFO] [1797274267.903118658] [pid_controller_node]: [S CURVE] idx=281 lap=8 v=0.789 cte=0.062 heading=-33.4 steer_raw=-0.748 steer=-0.748 lookahead=1.326 rate=2.18 age=0.104
+[pid_controller_node-1] [INFO] [1797274268.403238832] [pid_controller_node]: [S CURVE] idx=281 lap=8 v=0.431 cte=0.037 heading=-36.7 steer_raw=-0.749 steer=-0.749 lookahead=1.326 rate=2.18 age=0.087
+[pid_controller_node-1] [INFO] [1797274269.003815599] [pid_controller_node]: [S CURVE] idx=281 lap=8 v=0.261 cte=0.064 heading=-33.2 steer_raw=-0.748 steer=-0.748 lookahead=1.326 rate=2.18 age=0.316
+[pid_controller_node-1] [INFO] [1797274269.504312413] [pid_controller_node]: [S CURVE] idx=281 lap=8 v=0.075 cte=0.027 heading=-37.6 steer_raw=-0.757 steer=-0.757 lookahead=1.326 rate=2.18 age=0.206
+[pid_controller_node-1] [INFO] [1797274270.103700808] [pid_controller_node]: [S CURVE] idx=281 lap=8 v=0.039 cte=0.023 heading=-37.6 steer_raw=-0.763 steer=-0.763 lookahead=1.326 rate=2.18 age=0.240
+[pid_controller_node-1] [INFO] [1797274270.703554320] [pid_controller_node]: [S CURVE] idx=281 lap=8 v=0.033 cte=0.023 heading=-37.2 steer_raw=-0.769 steer=-0.769 lookahead=1.326 rate=2.18 age=0.258
+[pid_controller_node-1] [INFO] [1797274271.309353344] [pid_controller_node]: [S CURVE] idx=282 lap=8 v=0.031 cte=0.020 heading=-44.1 steer_raw=-0.751 steer=-0.751 lookahead=1.316 rate=2.10 age=0.225
+[pid_controller_node-1] [INFO] [1797274271.902961910] [pid_controller_node]: [S CURVE] idx=282 lap=8 v=0.034 cte=0.026 heading=-43.3 steer_raw=-0.758 steer=-0.758 lookahead=1.316 rate=2.10 age=0.185
+[pid_controller_node-1] [INFO] [1797274272.404399278] [pid_controller_node]: [S CURVE] idx=282 lap=8 v=0.034 cte=0.027 heading=-42.8 steer_raw=-0.764 steer=-0.764 lookahead=1.316 rate=2.10 age=0.034
+[pid_controller_node-1] [INFO] [1797274273.003710395] [pid_controller_node]: [S CURVE] idx=282 lap=8 v=0.034 cte=0.036 heading=-41.6 steer_raw=-0.768 steer=-0.768 lookahead=1.316 rate=2.10 age=0.286
+[pid_controller_node-1] [INFO] [1797274273.504841926] [pid_controller_node]: [S CURVE] idx=282 lap=8 v=0.037 cte=0.044 heading=-40.6 steer_raw=-0.774 steer=-0.774 lookahead=1.316 rate=2.10 age=0.236
+[pid_controller_node-1] [INFO] [1797274274.104064885] [pid_controller_node]: [S CURVE] idx=283 lap=8 v=0.048 cte=0.058 heading=-39.2 steer_raw=-0.748 steer=-0.748 lookahead=1.307 rate=2.05 age=0.120
+[pid_controller_node-1] [INFO] [1797274274.703604226] [pid_controller_node]: [S CURVE] idx=283 lap=8 v=0.065 cte=0.085 heading=-35.6 steer_raw=-0.754 steer=-0.754 lookahead=1.307 rate=2.05 age=0.137
+[pid_controller_node-1] [INFO] [1797274276.103201236] [pid_controller_node]: [THROTTLE LOW] idx=295 lap=8 v_est=0.869 v_target=0.400 ff=0.0320 pid=-0.0396 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797274279.402929023] [pid_controller_node]: [THROTTLE LOW] idx=310 lap=8 v_est=0.773 v_target=0.400 ff=0.0320 pid=-0.0345 thr=0.0000 age=0.05
+[pid_controller_node-1] [INFO] [1797274283.203455055] [pid_controller_node]: [THROTTLE LOW] idx=329 lap=8 v_est=0.739 v_target=0.400 ff=0.0320 pid=-0.0359 thr=0.0000 age=0.18
+[pid_controller_node-1] [INFO] [1797274286.702916750] [pid_controller_node]: [THROTTLE LOW] idx=343 lap=8 v_est=0.700 v_target=0.400 ff=0.0320 pid=-0.0360 thr=0.0000 age=0.01
+[pid_controller_node-1] [INFO] [1797274290.104127997] [pid_controller_node]: [THROTTLE LOW] idx=358 lap=8 v_est=0.671 v_target=0.400 ff=0.0320 pid=-0.0353 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797274293.604521425] [pid_controller_node]: 🏁 Lap 9 completed | time: 87.201 s
+[pid_controller_node-1] [INFO] [1797274293.702813258] [pid_controller_node]: [THROTTLE LOW] idx=0 lap=9 v_est=0.638 v_target=0.400 ff=0.0320 pid=-0.0310 thr=0.0010 age=0.14
+[pid_controller_node-1] [INFO] [1797274297.103292264] [pid_controller_node]: [THROTTLE LOW] idx=14 lap=9 v_est=0.646 v_target=0.400 ff=0.0320 pid=-0.0328 thr=0.0000 age=0.00
+[pid_controller_node-1] [INFO] [1797274300.705166894] [pid_controller_node]: [THROTTLE LOW] idx=32 lap=9 v_est=0.745 v_target=0.400 ff=0.0320 pid=-0.0432 thr=0.0000 age=0.03
+[pid_controller_node-1] [INFO] [1797274304.803138097] [pid_controller_node]: [THROTTLE LOW] idx=50 lap=9 v_est=0.675 v_target=0.400 ff=0.0320 pid=-0.0363 thr=0.0000 age=0.10
+[pid_controller_node-1] [INFO] [1797274308.104498973] [pid_controller_node]: [THROTTLE LOW] idx=65 lap=9 v_est=0.787 v_target=0.400 ff=0.0320 pid=-0.0476 thr=0.0000 age=0.04
+[pid_controller_node-1] [INFO] [1797274311.404151679] [pid_controller_node]: [THROTTLE LOW] idx=80 lap=9 v_est=0.787 v_target=0.400 ff=0.0320 pid=-0.0469 thr=0.0000 age=0.01
+[pid_controller_node-1] [INFO] [1797274314.803319348] [pid_controller_node]: [THROTTLE LOW] idx=97 lap=9 v_est=0.746 v_target=0.400 ff=0.0320 pid=-0.0432 thr=0.0000 age=0.10
+[pid_controller_node-1] [INFO] [1797274318.402967647] [pid_controller_node]: [THROTTLE LOW] idx=116 lap=9 v_est=0.848 v_target=0.400 ff=0.0320 pid=-0.0543 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797274321.503549251] [pid_controller_node]: [THROTTLE LOW] idx=128 lap=9 v_est=0.658 v_target=0.400 ff=0.0320 pid=-0.0337 thr=0.0008 age=0.09
+[pid_controller_node-1] [INFO] [1797274324.903096383] [pid_controller_node]: [THROTTLE LOW] idx=142 lap=9 v_est=0.695 v_target=0.400 ff=0.0320 pid=-0.0376 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797274328.603211270] [pid_controller_node]: [THROTTLE LOW] idx=158 lap=9 v_est=0.742 v_target=0.400 ff=0.0320 pid=-0.0429 thr=0.0000 age=0.11
+[pid_controller_node-1] [INFO] [1797274332.103388947] [pid_controller_node]: [THROTTLE LOW] idx=175 lap=9 v_est=0.744 v_target=0.400 ff=0.0320 pid=-0.0428 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797274335.703087360] [pid_controller_node]: [THROTTLE LOW] idx=192 lap=9 v_est=0.812 v_target=0.400 ff=0.0320 pid=-0.0501 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797274339.102882411] [pid_controller_node]: [THROTTLE LOW] idx=209 lap=9 v_est=0.788 v_target=0.400 ff=0.0320 pid=-0.0481 thr=0.0000 age=0.05
+[pid_controller_node-1] [INFO] [1797274342.403911276] [pid_controller_node]: [THROTTLE LOW] idx=222 lap=9 v_est=0.707 v_target=0.400 ff=0.0320 pid=-0.0389 thr=0.0000 age=0.05
+[pid_controller_node-1] [INFO] [1797274345.204993760] [pid_controller_node]: [S CURVE] idx=231 lap=9 v=0.253 cte=0.043 heading=-0.6 steer_raw=-0.048 steer=-0.048 lookahead=1.301 rate=2.01 age=0.084
+[pid_controller_node-1] [INFO] [1797274345.802928454] [pid_controller_node]: [S CURVE] idx=237 lap=9 v=0.464 cte=0.032 heading=2.0 steer_raw=0.008 steer=0.008 lookahead=1.342 rate=2.28 age=0.314
+[pid_controller_node-1] [INFO] [1797274345.903179454] [pid_controller_node]: [THROTTLE LOW] idx=240 lap=9 v_est=0.687 v_target=0.400 ff=0.0320 pid=-0.0372 thr=0.0000 age=0.09
+[pid_controller_node-1] [INFO] [1797274346.309165950] [pid_controller_node]: [S CURVE] idx=243 lap=9 v=0.841 cte=-0.017 heading=3.6 steer_raw=0.063 steer=0.063 lookahead=1.408 rate=2.72 age=0.222
+[pid_controller_node-1] [INFO] [1797274346.903030931] [pid_controller_node]: [S CURVE] idx=243 lap=9 v=0.723 cte=-0.022 heading=4.3 steer_raw=0.079 steer=0.079 lookahead=1.408 rate=2.72 age=0.075
+[pid_controller_node-1] [INFO] [1797274347.403632670] [pid_controller_node]: [S CURVE] idx=244 lap=9 v=0.509 cte=-0.026 heading=3.8 steer_raw=0.072 steer=0.072 lookahead=1.418 rate=2.78 age=0.227
+[pid_controller_node-1] [INFO] [1797274348.003018716] [pid_controller_node]: [S CURVE] idx=243 lap=9 v=0.158 cte=-0.019 heading=4.5 steer_raw=0.078 steer=0.078 lookahead=1.408 rate=2.72 age=0.147
+[pid_controller_node-1] [INFO] [1797274348.504137898] [pid_controller_node]: [S CURVE] idx=245 lap=9 v=0.155 cte=-0.035 heading=2.9 steer_raw=0.067 steer=0.067 lookahead=1.427 rate=2.84 age=0.054
+[pid_controller_node-1] [INFO] [1797274349.102915464] [pid_controller_node]: [S CURVE] idx=251 lap=9 v=0.369 cte=-0.044 heading=-0.7 steer_raw=0.019 steer=0.019 lookahead=1.450 rate=3.00 age=0.193
+[pid_controller_node-1] [INFO] [1797274349.605036732] [pid_controller_node]: [S CURVE] idx=257 lap=9 v=0.807 cte=-0.006 heading=-4.7 steer_raw=0.037 steer=0.037 lookahead=1.450 rate=3.00 age=0.043
+[pid_controller_node-1] [INFO] [1797274349.605558768] [pid_controller_node]: [THROTTLE LOW] idx=257 lap=9 v_est=0.807 v_target=0.400 ff=0.0320 pid=-0.0499 thr=0.0000 age=0.04
+[pid_controller_node-1] [INFO] [1797274350.203465507] [pid_controller_node]: [S CURVE] idx=262 lap=9 v=0.918 cte=0.044 heading=-8.8 steer_raw=0.189 steer=0.189 lookahead=1.450 rate=3.00 age=0.256
+[pid_controller_node-1] [INFO] [1797274350.803205825] [pid_controller_node]: [S CURVE] idx=262 lap=9 v=0.701 cte=0.038 heading=-7.9 steer_raw=0.198 steer=0.198 lookahead=1.450 rate=3.00 age=0.247
+[pid_controller_node-1] [INFO] [1797274351.309438433] [pid_controller_node]: [S CURVE] idx=260 lap=9 v=0.255 cte=0.022 heading=-5.4 steer_raw=0.182 steer=0.182 lookahead=1.450 rate=3.00 age=0.113
+[pid_controller_node-1] [INFO] [1797274351.904655485] [pid_controller_node]: [S CURVE] idx=262 lap=9 v=0.115 cte=0.034 heading=-7.2 steer_raw=0.199 steer=0.199 lookahead=1.450 rate=3.00 age=0.039
+[pid_controller_node-1] [INFO] [1797274352.504372967] [pid_controller_node]: [S CURVE] idx=267 lap=9 v=0.385 cte=0.163 heading=-17.7 steer_raw=0.106 steer=0.106 lookahead=1.450 rate=3.00 age=0.023
+[pid_controller_node-1] [INFO] [1797274353.103807434] [pid_controller_node]: [S CURVE] idx=275 lap=9 v=0.802 cte=0.066 heading=28.7 steer_raw=-0.250 steer=-0.250 lookahead=1.411 rate=2.74 age=0.077
+[pid_controller_node-1] [INFO] [1797274353.104281673] [pid_controller_node]: [THROTTLE LOW] idx=275 lap=9 v_est=0.802 v_target=0.400 ff=0.0320 pid=-0.0488 thr=0.0000 age=0.08
+[pid_controller_node-1] [INFO] [1797274353.703282888] [pid_controller_node]: [S CURVE] idx=279 lap=9 v=0.870 cte=-0.060 heading=1.5 steer_raw=-0.384 steer=-0.384 lookahead=1.353 rate=2.35 age=0.284
+[pid_controller_node-1] [INFO] [1797274354.310673883] [pid_controller_node]: [S CURVE] idx=278 lap=9 v=0.590 cte=-0.044 heading=4.4 steer_raw=-0.399 steer=-0.399 lookahead=1.368 rate=2.45 age=0.167
+[pid_controller_node-1] [INFO] [1797274354.903345795] [pid_controller_node]: [S CURVE] idx=277 lap=9 v=0.217 cte=-0.027 heading=9.6 steer_raw=-0.386 steer=-0.386 lookahead=1.382 rate=2.55 age=0.070
+[pid_controller_node-1] [INFO] [1797274355.403523064] [pid_controller_node]: [S CURVE] idx=277 lap=9 v=0.115 cte=-0.033 heading=10.9 steer_raw=-0.386 steer=-0.386 lookahead=1.382 rate=2.55 age=0.313
+[pid_controller_node-1] [INFO] [1797274356.002978439] [pid_controller_node]: [S CURVE] idx=282 lap=9 v=0.231 cte=-0.035 heading=-11.3 steer_raw=-0.492 steer=-0.492 lookahead=1.316 rate=2.10 age=0.241
+[pid_controller_node-1] [INFO] [1797274356.403435809] [pid_controller_node]: [THROTTLE LOW] idx=289 lap=9 v_est=0.656 v_target=0.400 ff=0.0320 pid=-0.0335 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797274360.103374132] [pid_controller_node]: [THROTTLE LOW] idx=303 lap=9 v_est=0.744 v_target=0.400 ff=0.0320 pid=-0.0428 thr=0.0000 age=0.05
+[pid_controller_node-1] [INFO] [1797274364.003880791] [pid_controller_node]: [THROTTLE LOW] idx=318 lap=9 v_est=0.727 v_target=0.400 ff=0.0320 pid=-0.0415 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797274367.403127015] [pid_controller_node]: [THROTTLE LOW] idx=330 lap=9 v_est=0.649 v_target=0.400 ff=0.0320 pid=-0.0321 thr=0.0000 age=0.15
+[pid_controller_node-1] [INFO] [1797274371.205005650] [pid_controller_node]: [THROTTLE LOW] idx=347 lap=9 v_est=0.761 v_target=0.400 ff=0.0320 pid=-0.0447 thr=0.0000 age=0.07
+[pid_controller_node-1] [INFO] [1797274374.903061091] [pid_controller_node]: [THROTTLE LOW] idx=365 lap=9 v_est=0.796 v_target=0.400 ff=0.0320 pid=-0.0480 thr=0.0000 age=0.02
+[pid_controller_node-1] [INFO] [1797274378.203305456] [pid_controller_node]: 🏁 Lap 10 completed | time: 84.599 s

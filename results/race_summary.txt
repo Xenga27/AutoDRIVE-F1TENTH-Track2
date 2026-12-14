@@ -1,0 +1,17 @@
+AutoDRIVE Track 2 - Racing Line V5
+========================================
+Lap 01: 84.600 s
+Lap 02: 86.100 s
+Lap 03: 85.900 s
+Lap 04: 86.311 s
+Lap 05: 84.890 s
+Lap 06: 85.109 s
+Lap 07: 84.591 s
+Lap 08: 83.500 s
+Lap 09: 87.201 s
+Lap 10: 84.599 s
+
+Completed laps: 10/10
+Total time: 852.801 s
+Average: 85.280 s
+Best lap: 8 (83.500 s)
